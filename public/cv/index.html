@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mauro Imán - Senior Product Designer - CV</title>
+<meta name="description" content="Mauro Imán, Senior Product Designer. Enterprise SaaS, data-rich dashboards, AI UX and design systems. Córdoba, Argentina, LATAM time zone.">
+<meta name="author" content="Mauro Imán">
+<meta name="theme-color" content="#EDEFEE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0F0D" media="(prefers-color-scheme: dark)">
+<script>try{var t=localStorage.getItem("mi-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ===== Imán design system v1.0 (mauroiman.com/design.md) ===== */
+:root{
+  --paper:#EDEFEE; --panel:#E1E5E3; --ink:#0E1311; --ink-2:#4B5550; --line:#C5CCC8;
+  --accent:#08704E; --fill:#0E8A5F; --fill-inv:#4ADE9E; --on-accent:#FFFFFF; --tint:rgba(14,138,95,.1);
+  --sans:"Geist","Inter","Helvetica Neue",Arial,sans-serif;
+  --mono:"Geist Mono","IBM Plex Mono",ui-monospace,monospace;
+  --spring:cubic-bezier(.3,1.45,.5,1); --out:cubic-bezier(.2,.8,.1,1);
+  --gut:24px;
+  /* aliases used by the shared print rules */
+  --display:var(--sans); --ink-3:var(--ink-2); --accent-ink:var(--accent); --accent-soft:transparent; --chip:var(--panel); --bg:var(--paper);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0B0F0D; --panel:#131916; --ink:#E6EBE8; --ink-2:#97A39D; --line:#25302B;
+    --accent:#4ADE9E; --fill:#4ADE9E; --fill-inv:#08704E; --on-accent:#06110C; --tint:rgba(74,222,158,.1);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0B0F0D; --panel:#131916; --ink:#E6EBE8; --ink-2:#97A39D; --line:#25302B;
+  --accent:#4ADE9E; --fill:#4ADE9E; --fill-inv:#08704E; --on-accent:#06110C; --tint:rgba(74,222,158,.1);
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;transition:background-color .2s,color .2s}
+a{color:inherit;text-decoration:none}
+strong{font-weight:700;color:var(--ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.lbl,.case-print{display:none}
+.contact svg{display:none}
+
+/* Tilde: the only brand mark (3:11, fully rounded, 34deg clockwise) */
+.tilde{display:inline-block;width:3px;height:11px;border-radius:2px;background:var(--fill);transform:rotate(34deg);flex:none}
+
+/* ---------- Toolbar ---------- */
+.toolbar{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.toolbar__in{max-width:1280px;margin:0 auto;padding:12px 32px;display:flex;align-items:center;gap:8px}
+.logo{font-weight:700;letter-spacing:-.01em;margin-right:auto}
+.logo span{color:var(--accent)}
+.btn{font:500 12px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.06em;display:inline-flex;align-items:center;gap:10px;min-height:36px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;transition:border-color .2s,transform .35s var(--spring)}
+.btn:hover{border-color:var(--ink)}
+.btn--primary{background:var(--ink);color:var(--paper);border-color:var(--ink);min-height:44px;font:600 14px/1.2 var(--sans);text-transform:none;letter-spacing:0}
+.btn--primary .tilde{background:var(--fill-inv)}
+.btn--primary:hover{transform:translateY(-2px)}
+
+/* ---------- Page ---------- */
+.sheet{max-width:1280px;margin:0 auto;padding:0 32px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut)}
+
+/* ---------- Hero ---------- */
+.hero{padding:clamp(56px,8vw,112px) 0 48px}
+.hero__top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);align-items:end}
+.identity{grid-column:1/9;display:flex;flex-direction:column}
+.eyebrow{order:-1;font:400 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);display:flex;align-items:center;gap:10px;margin-bottom:24px}
+.eyebrow .dot{display:inline-block;width:3px;height:11px;border-radius:2px;background:var(--fill);transform:rotate(34deg)}
+h1{font-weight:750;font-size:clamp(2.75rem,7.5vw,6.5rem);line-height:.94;letter-spacing:-.05em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--accent)}
+.role{margin-top:20px;font-size:1.25rem;font-weight:600;letter-spacing:-.01em}
+.role span{color:var(--ink-2);font-weight:400}
+.contact{grid-column:9/13;list-style:none;display:grid;gap:12px;font-size:14px}
+.contact li{display:flex;flex-direction:column}
+.contact .lbl{display:block;font:400 11px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.contact a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--line)}
+.contact a:hover{text-decoration-color:var(--ink)}
+
+.summary{margin-top:clamp(48px,7vw,96px);padding-top:32px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);row-gap:20px}
+.summary h2{grid-column:1/4;font:400 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.summary .lead{grid-column:4/13;font-weight:650;font-size:1.75rem;line-height:1.15;letter-spacing:-.025em;text-wrap:balance;max-width:28ch}
+.summary .lead em{font-style:normal}
+.summary > div{grid-column:4/13;max-width:64ch}
+.summary p.body{color:var(--ink-2);text-wrap:pretty}
+.summary p.body + p.body{margin-top:12px}
+
+/* ---------- Metrics ---------- */
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--gut);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 0}
+.metric b{display:block;font-weight:700;font-size:clamp(2rem,3.4vw,2.75rem);line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.metric span{display:block;margin-top:12px;font-size:14px;line-height:1.45;color:var(--ink-2);max-width:26ch}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(56px,8vw,112px) 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut)}
+section > *{grid-column:1/13}
+.sec-head{display:flex;flex-direction:column;gap:12px;margin-bottom:48px}
+.sec-head .num{font:400 12px/1 var(--mono);letter-spacing:.06em;color:var(--ink-2)}
+.sec-head h2{font-weight:700;font-size:clamp(2rem,4vw,3rem);line-height:1;letter-spacing:-.035em}
+.sec-head h2 em{font-style:normal;color:var(--ink-2)}
+
+/* ---------- Skills ---------- */
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--gut);row-gap:32px}
+.skill-group h3{font:400 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.skill-group ul{list-style:none;display:grid;gap:8px}
+.skill-group li{font-size:15px;font-weight:500;line-height:1.4}
+.tools{margin-top:48px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut)}
+.tools h3{grid-column:1/4;font:400 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);padding-top:8px}
+.tools p{grid-column:4/13;display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:400 12px/1.2 var(--mono);padding:8px 12px;border-radius:999px;border:1px solid var(--line);color:var(--ink)}
+
+/* ---------- Experience ---------- */
+.job{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);padding:40px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job__meta{grid-column:1/4;display:flex;flex-direction:column;align-items:flex-start}
+.job > div:last-child{grid-column:4/13}
+.job__meta h3{font-size:1.25rem;font-weight:700;line-height:1.2;letter-spacing:-.015em}
+.dates{order:-1;margin-bottom:12px;font:400 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.company{margin-top:6px;font-weight:600}
+.type{margin-top:2px;font-size:14px;color:var(--ink-2)}
+.case{margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.case svg{display:none}
+.case::after{content:"";width:3px;height:10px;border-radius:2px;background:var(--fill);transform:translate(-4px,4px) rotate(34deg);opacity:0;transition:opacity .2s,transform .35s var(--spring)}
+.case:hover::after{opacity:1;transform:rotate(34deg)}
+.job__context{font-weight:600;font-size:1.25rem;line-height:1.3;letter-spacing:-.015em;margin-bottom:20px;max-width:52ch;text-wrap:balance}
+.wins{list-style:none;display:grid;gap:12px;max-width:72ch}
+.wins li{position:relative;padding-left:24px;font-size:15px;color:var(--ink-2);line-height:1.55;text-wrap:pretty}
+.wins li::before{content:"";position:absolute;left:4px;top:.45em;width:3px;height:10px;border-radius:2px;background:var(--fill);transform:rotate(34deg)}
+.wins .tag{color:var(--ink);font-weight:600}
+.kpi{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+
+.archive{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gut)}
+.card{background:var(--panel);border-radius:6px;padding:32px}
+.card h3{font-size:1.25rem;font-weight:700;letter-spacing:-.015em}
+.card .company{font-size:15px;color:var(--ink-2);font-weight:500;margin-top:4px}
+.card ul{margin-top:20px}
+
+/* ---------- Education, courses, languages ---------- */
+.bg-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);row-gap:40px}
+.bg-grid > div:nth-child(1){grid-column:1/4}
+.bg-grid > div:nth-child(2){grid-column:4/7}
+.bg-grid > div:nth-child(3){grid-column:7/13}
+.bg-grid h3{font:400 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.item + .item{margin-top:16px}
+.item b{display:block;font-size:15px;font-weight:600;line-height:1.3}
+.item span{display:block;font-size:14px;color:var(--ink-2)}
+.langs{list-style:none}
+.lang{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;font-weight:600;padding:8px 0;border-bottom:1px solid var(--line)}
+.lang em{font:400 12px/1 var(--mono);font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.courses{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px var(--gut)}
+.courses .item + .item{margin-top:0}
+
+/* ---------- Teams list ---------- */
+.clients{list-style:none;display:flex;flex-wrap:wrap;align-items:center;row-gap:12px}
+.clients li{display:inline-flex;align-items:center;font-size:1.75rem;font-weight:600;line-height:1.2;letter-spacing:-.025em;color:var(--ink-2);transition:color .2s}
+.clients li:hover{color:var(--ink)}
+.clients li + li::before{content:"";width:3px;height:14px;border-radius:2px;background:var(--fill);transform:rotate(34deg);margin:0 18px}
+
+/* ---------- Closing + footer wordmark ---------- */
+.foot{padding:clamp(56px,8vw,112px) 0 0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gut);row-gap:24px;align-items:end;overflow:hidden}
+.foot p{grid-column:1/9;font-weight:700;font-size:clamp(2rem,4vw,3rem);line-height:1;letter-spacing:-.035em;text-wrap:balance}
+.foot p em{font-style:normal}
+.foot > a{grid-column:9/13;justify-self:end;display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:12px 20px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:600;font-size:14px;transition:transform .35s var(--spring)}
+.foot > a::after{content:"";width:3px;height:11px;border-radius:2px;background:var(--fill-inv);transform:rotate(34deg)}
+.foot > a:hover{transform:translateY(-2px)}
+.wordmark{grid-column:1/13;margin-top:48px;font-weight:800;font-size:clamp(6rem,29vw,23rem);line-height:.8;letter-spacing:-.055em;color:var(--ink);margin-bottom:-.12em;user-select:none}
+.wordmark span{color:var(--accent)}
+
+/* ---------- Responsive (screen only) ---------- */
+@media screen and (max-width:900px){
+  .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .metrics{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}
+}
+@media screen and (max-width:760px){
+  :root{--gut:16px}
+  .sheet,.toolbar__in{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+  .identity,.contact,.summary h2,.summary .lead,.summary > div,.job__meta,.job > div:last-child,.tools h3,.tools p,.foot p,.foot > a,
+  .bg-grid > div:nth-child(1),.bg-grid > div:nth-child(2),.bg-grid > div:nth-child(3){grid-column:1/-1}
+  .contact{margin-top:32px}
+  .job__meta{margin-bottom:20px}
+  .foot > a{justify-self:start}
+  .archive,.courses{grid-template-columns:1fr}
+  .clients li{font-size:1.375rem}
+}
+@media screen and (max-width:480px){
+  .skills,.metrics{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ---------- Print / PDF (A4) ----------
+   ATS-safe: single reading column, DOM order = visual order,
+   no side-by-side text blocks, no ligatures, standard headings. */
+@page{size:A4;margin:13mm 0 13mm 0}
+@page:first{margin-top:0}
+@media print{
+  :root,:root:not([data-theme="light"]),:root[data-theme="dark"]{
+    --bg:#fff; --paper:#fff; --ink:#16161a; --ink-2:#3d3d44; --ink-3:#73737b;
+    --line:#e6e3dc; --accent:#ef6c1f; --accent-soft:#fdebdd; --accent-ink:#b44a0c; --chip:#f3f1ec;
+  }
+  html,body{background:#fff}
+  body{font-size:9.6pt;line-height:1.5;font-variant-ligatures:none;font-feature-settings:"liga" 0,"clig" 0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .toolbar,.eyebrow,.sec-head .num,.contact svg{display:none}
+  .sheet{max-width:none;margin:0;border-radius:0;box-shadow:none;overflow:visible}
+
+  /* Hero: name, title, contact, summary. Stacked, no separator glyphs */
+  .hero{padding:13mm 15mm 7mm}
+  .hero::before{top:-60px;right:-60px;width:260px;height:260px}
+  .hero__top{display:block}
+  h1{font-size:40pt}
+  .role{font-size:13pt;margin-top:8px}
+  .role span{display:none}
+  .contact{display:block;font-size:9pt;margin-top:8px;padding:0;min-width:0}
+  .contact li{display:block;line-height:1.45}
+  .lbl{display:inline;font-weight:700;color:var(--accent-ink)}
+  .summary{display:block;margin-top:16px}
+  .summary h2{margin:0 0 8px;font-size:8pt}
+  .summary .lead{font-size:14pt;margin-bottom:8px}
+  .summary p.body{font-size:9.4pt}
+  .summary p.body + p.body{margin-top:5px}
+
+  /* Key results: a plain bulleted list, one per line */
+  .metrics{display:block;padding:3mm 15mm 4mm}
+  .metric,.metric:first-child{display:block;position:relative;padding:1px 0 1px 16px;border:0}
+  .metric::before{content:"\2022";position:absolute;left:2px;color:var(--accent)}
+  .metric b{display:inline;font:800 9.6pt/1.5 var(--sans);letter-spacing:0;color:var(--accent-ink)}
+  .metric span{display:inline;margin:0;font-size:9.3pt;color:var(--ink-2)}
+
+  /* Sections */
+  section{padding:7mm 15mm}
+  .sec-head{margin-bottom:12px;break-after:avoid}
+  .sec-head h2{font-size:18pt}
+
+  /* Skills: "Label: a, b, c" */
+  .skills{display:block}
+  .skill-group{display:block;padding:3px 0;font-size:0}
+  .skill-group h3{display:inline;margin:0;padding:0;border:0;font:700 9.3pt/1.55 var(--sans);letter-spacing:0;text-transform:none;color:var(--accent-ink)}
+  .skill-group h3::after{content:": "}
+  .skill-group ul{display:inline}
+  .skill-group li{display:inline;font-size:9.3pt;line-height:1.55}
+  .skill-group li + li::before{content:", "}
+  .tools{display:block;margin-top:0;padding:3px 0}
+  .tools h3{display:inline;margin:0;font:700 9.3pt/1.55 var(--sans);letter-spacing:0;text-transform:none;color:var(--accent-ink)}
+  .tools h3::after{content:": "}
+  .tools p{display:inline;font-size:0}
+  .chip{display:inline;background:none;padding:0;font-size:9.3pt;font-weight:500;color:var(--ink-2)}
+  .chip + .chip::before{content:", "}
+
+  /* Jobs: title / company (type) / dates / bullets / case-study URL */
+  .job{display:block;padding:12px 0;break-inside:avoid}
+  .job:first-of-type{padding-top:0}
+  .job__meta{display:block;margin-bottom:6px;break-after:avoid}
+  .job__meta h3{font-size:12pt;margin-bottom:1px}
+  .company,.type,.dates{margin:0;font:600 9.3pt/1.45 var(--sans);background:none;padding:0;border-radius:0;color:var(--ink-2)}
+  .company{display:inline}
+  .type{display:inline;font-weight:500;color:var(--ink-3)}
+  .type::before{content:" ("}
+  .type::after{content:")"}
+  .dates{display:block;color:var(--accent-ink);font-weight:700}
+  .case{display:none}
+  .case-print{display:block;margin-top:6px;padding-left:16px;font-size:8.8pt;color:var(--ink-3)}
+  .case-print a{color:var(--accent-ink);text-decoration:underline}
+  .job__context{font-size:10.5pt;margin-bottom:6px;break-after:avoid}
+  .wins{gap:4px}
+  .wins li{font-size:9.3pt;padding-left:16px;break-inside:avoid}
+  .wins li::before{content:"\2022";width:auto;height:auto;background:none;top:0;left:2px;color:var(--accent)}
+  .wins .tag{display:none}
+  .kpi{display:inline;padding:0}
+
+  .archive{display:block}
+  .card{border:0;border-radius:0;padding:0 0 10px;break-inside:avoid}
+  .card + .card{padding-top:10px;border-top:1px solid var(--line)}
+  .card h3{font-size:11pt}
+  .card .company{display:block;font-size:9.3pt}
+  .card ul{margin-top:6px}
+
+  /* Education etc: "Name (Institution, Year)", one per line */
+  .bg-grid{display:block}
+  .bg-grid > div + div{margin-top:12px}
+  .bg-grid h3{font-size:8pt;margin-bottom:5px;color:var(--accent-ink)}
+  .item{font-size:0}
+  .item + .item,.courses .item + .item{margin-top:3px}
+  .item b,.item span,.item small{display:inline;font-size:9.3pt;line-height:1.5}
+  .item span{color:var(--ink-2)}
+  .item span::before{content:"\00a0("}
+  .item span:last-child::after{content:")"}
+  .item small{font-family:var(--sans);color:var(--ink-2)}
+  .item small::before{content:", "}
+  .item small::after{content:")"}
+  .langs{display:block}
+  .lang{display:block;border:0;padding:0;font-size:9.3pt}
+  .lang em{font:500 9.3pt/1.5 var(--sans);color:var(--ink-2)}
+  .lang em::before{content:"("}
+  .lang em::after{content:")"}
+  .courses{display:block}
+
+  .clients{display:block;font-size:0}
+  .clients li{display:inline;font-size:13pt}
+  .clients li + li::before{content:", "}
+  .foot{display:block;padding:7mm 15mm}
+  .foot p{font-size:12.5pt}
+  .foot a{display:inline-block;margin-top:6px;font-size:9.3pt}
+  .keep{break-inside:avoid}
+}
+
+
+/* Dic 2026: more content per job; compact print so the PDF stays at 3 pages */
+@media print{
+  .hero{padding:11mm 15mm 5mm}
+  h1{font-size:36pt}
+  .summary{margin-top:12px}
+  .summary p.body,.wins li,.skill-group li,.skill-group h3,.tools h3,.chip,.item b,.item span,.item small,.lang,.lang em,.metric span{font-size:9pt}
+  .metrics{padding:2mm 15mm 3mm}
+  section{padding:5mm 15mm}
+  .sec-head{margin-bottom:9px}
+  .job{padding:8px 0;break-inside:auto}
+  .job__context{break-after:avoid}
+  .wins{gap:3px}
+  .case-print{margin-top:4px}
+}
+
+/* Imán print overrides: same ATS-safe single column, brand colors, tilde bullets
+   (a transparent "•" stays in the text layer so ATS still detects bullets) */
+@media print{
+  :root,:root:not([data-theme="light"]),:root[data-theme="dark"]{
+    --paper:#fff; --bg:#fff; --panel:#fff; --ink:#0E1311; --ink-2:#4B5550; --ink-3:#4B5550; --line:#C5CCC8;
+    --accent:#08704E; --accent-ink:#08704E; --accent-soft:transparent; --fill:#0E8A5F; --chip:transparent;
+  }
+  body{font-family:var(--sans)}
+  .toolbar,.wordmark{display:none}
+  .sheet{padding:0}
+  section,.hero__top,.summary,.metrics,.tools,.job,.bg-grid,.foot{display:block}
+  .hero{padding:11mm 15mm 5mm}
+  h1{font-weight:750;letter-spacing:-.045em;line-height:.95}
+  h1 em{color:var(--accent)}
+  .role{font-weight:600}
+  .contact li{display:block}
+  .contact .lbl{display:inline;font:700 9pt/1.45 var(--sans);letter-spacing:0;text-transform:none;color:var(--accent)}
+  .contact a{text-decoration:none}
+  .summary{border:0;padding:0}
+  .summary h2{font:400 8pt/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+  .summary .lead{max-width:none;font-weight:650;letter-spacing:-.02em}
+  .summary > div{max-width:none}
+  .metrics{border:0}
+  .metric b{color:var(--ink)}
+  .metric::before,.wins li::before{content:"\2022";color:transparent;background:none;width:auto;height:auto;border-radius:0;transform:none;position:absolute;left:2px;top:0}
+  .metric::after,.wins li::after{content:"";position:absolute;left:6px;top:.42em;width:2.4px;height:8.5px;border-radius:2px;background:var(--fill);transform:rotate(34deg)}
+  .sec-head{display:block}
+  .sec-head h2{font-weight:700;letter-spacing:-.03em}
+  .skill-group h3,.tools h3{font-family:var(--sans);color:var(--accent)}
+  .chip{border:0;font-family:var(--sans)}
+  .dates{font-family:var(--sans);text-transform:none;letter-spacing:0;color:var(--accent)}
+  .job__context{max-width:none}
+  .wins{max-width:none}
+  .wins li{color:var(--ink-2)}
+  .kpi{color:var(--ink)}
+  .card{background:none;border-radius:0}
+  .bg-grid h3{border:0;padding:0;font:400 8pt/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+  .lang{border:0}
+  .clients li{color:var(--ink-2);font-weight:600}
+  .clients li + li::before{width:auto;height:auto;background:none;border-radius:0;transform:none;margin:0}
+  .foot{padding:7mm 15mm}
+  .foot p{font-weight:700}
+  .foot > a{display:inline-block;min-height:0;padding:0;margin-top:6px;background:none;color:var(--accent);border-radius:0;font-size:9.3pt}
+  .foot > a::after{display:none}
+  .wins li,.summary p.body{line-height:1.45}
+  section{padding:4.5mm 15mm}
+  .hero{padding:9mm 15mm 4mm}
+  .foot{padding:4mm 15mm 0;break-inside:avoid}
+  .foot p{font-size:11pt}
+  .foot > a{margin-top:2px}
+}
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="toolbar__in">
+    <a class="logo" href="https://mauroiman.com/">Mauro Im<span>á</span>n</a>
+    <button class="btn" id="theme" type="button" aria-label="Toggle light or dark theme">Theme</button>
+    <button class="btn btn--primary" type="button" onclick="window.print()">Download PDF <span class="tilde" aria-hidden="true"></span></button>
+  </div>
+</div>
+
+<main class="sheet">
+
+  <!-- ===== Header ===== -->
+  <header class="hero">
+    <div class="hero__top">
+      <div class="identity">
+        <h1>Mauro Im<em>á</em>n</h1>
+        <p class="role">Senior Product Designer <span>· Enterprise SaaS · Data &amp; AI UX</span></p>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Open to new opportunities · Remote</p>
+      </div>
+      <ul class="contact">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg><span class="lbl">Email: </span><a href="mailto:maurito@gmail.com">maurito@gmail.com</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="lbl">Phone: </span><a href="tel:+5493515952977">+54 9 351 595 2977</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="lbl">Portfolio: </span><a href="https://mauroiman.com/">www.mauroiman.com</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="lbl">Location: </span>Córdoba, Argentina (LATAM time zone)</li>
+      </ul>
+    </div>
+
+    <div class="summary">
+      <h2>Professional Summary</h2>
+      <p class="lead">I design <em>data-rich enterprise platforms</em>, together with the teams that build and run them.</p>
+      <div>
+        <p class="body">Senior Product Designer with a track record on enterprise SaaS and mission-critical platforms for companies like <strong>Compass</strong> and <strong>YPF</strong>. I usually work as the lead or sole designer inside small cross-functional teams, taking products from ambiguous problem to shipped solution. At Compass, I redesigned a contract renewal workflow with Legal, HR and Finance that saved an estimated $400k a year. At YPF, I designed the real-time fleet platform that cut emergency response time by 35%.</p>
+        <p class="body">I've collaborated remotely with <strong>US-based teams</strong> at Compass and DSA Labs. I lead through influence rather than title: facilitating stakeholder workshops, aligning directors and executives on decisions, and running <strong>Design System Office Hours</strong>. My <strong>agentic workflow</strong> (Claude Code, Grok Build, MCP) gets me from idea to validated prototype faster.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Key results ===== -->
+  <div class="metrics">
+    <div class="metric"><b>$400k</b><span> annual savings from a contract renewal redesign at Compass</span></div>
+    <div class="metric"><b>35% faster</b><span> emergency response with real-time fleet monitoring at YPF</span></div>
+    <div class="metric"><b>4.8/5</b><span> CSAT on a self-service compliance platform at Compass</span></div>
+    <div class="metric"><b>15% fewer</b><span> road incidents across a ~3,500-truck fleet at YPF</span></div>
+  </div>
+
+  <!-- ===== Skills ===== -->
+  <section>
+    <div class="sec-head"><span class="num">01</span><h2>Skills</h2></div>
+    <div class="skills">
+      <div class="skill-group">
+        <h3>Strategy &amp; Collaboration</h3>
+        <ul>
+          <li>Product Design Strategy</li>
+          <li>Enterprise SaaS &amp; B2B</li>
+          <li>Stakeholder &amp; Executive Alignment</li>
+          <li>Influence without Authority</li>
+          <li>Remote, Cross-time-zone Teams</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Data &amp; AI UX</h3>
+        <ul>
+          <li>Dashboards &amp; Analytics UX</li>
+          <li>Conversational AI &amp; AI Assistants</li>
+          <li>AI Trust: Guardrails &amp; Human Handoff</li>
+          <li>Structured Data Capture</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Systems &amp; Design Ops</h3>
+        <ul>
+          <li>Design Systems Architecture</li>
+          <li>Multi-brand Tokens &amp; Variables</li>
+          <li>Complex Information Architecture</li>
+          <li>Agentic Design-to-Code Workflows</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Research &amp; Validation</h3>
+        <ul>
+          <li>Customer Discovery &amp; Workshops</li>
+          <li>Usability Testing</li>
+          <li>Rapid Prototyping</li>
+          <li>Product Analytics</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tools">
+      <h3>Tools</h3>
+      <p><span class="chip">Figma (Variables &amp; Tokens)</span> <span class="chip">Claude Code</span> <span class="chip">Grok Build (formerly Cursor)</span> <span class="chip">MCP</span> <span class="chip">Linear</span> <span class="chip">PostHog</span> <span class="chip">Confluence + Jira</span> <span class="chip">User Interviews</span> <span class="chip">Dovetail</span> <span class="chip">FigJam</span> <span class="chip">Miro</span> <span class="chip">Adobe CC Suite</span> <span class="chip">Google Workspace</span> <span class="chip">Slack + Teams</span></p>
+    </div>
+  </section>
+
+  <!-- ===== Work experience ===== -->
+  <section>
+    <div class="sec-head"><span class="num">02</span><h2>Work <em>Experience</em></h2></div>
+
+    <article class="job">
+      <div class="job__meta">
+        <h3>Product Design Lead</h3>
+        <p class="company">Datria360</p>
+        <p class="type">AI-native SaaS for service businesses</p>
+        <p class="dates">Sep 2025 – Present</p>
+        <a class="case" href="https://app.datria360.com/" target="_blank" rel="noopener">View app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div>
+        <p class="job__context">An AI receptionist on WhatsApp that books, reminds and reschedules appointments.</p>
+        <ul class="wins">
+          <li><strong class="tag">Designing for trust.</strong> Defined the assistant's guardrails, tools, tone and system prompt. It asks clarifying questions when intent is ambiguous and hands off to staff when it has no answer, detects frustration or the patient asks for a person. Staff get a visual and sound alert, the assistant pauses, and it resumes manually or after 24 hours.</li>
+          <li><strong class="tag">No invented answers.</strong> Bookings and reschedules run through deterministic functions that validate patient data and only offer real available slots. Results: <span class="kpi">98% attendance</span> over the last 90 days (260 appointments), <span class="kpi">11.6%</span> of bookings captured after hours and <span class="kpi">~5 h/week</span> of admin time saved.</li>
+          <li><strong class="tag">Agentic workflow.</strong> Built the product with an agentic design-to-code workflow (Grok Build, MCP), triaging feedback into Linear and querying PostHog in natural language to find where users hit friction.</li>
+        </ul>
+        <p class="case-print">Live app: <a href="https://app.datria360.com/">app.datria360.com</a></p>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="job__meta">
+        <h3>Senior Product Designer</h3>
+        <p class="company">Compass</p>
+        <p class="type">Enterprise real-estate tech, remote with US team</p>
+        <p class="dates">May 2024 – Sep 2025</p>
+        <a class="case" href="https://mauroiman.com/work/compass/" target="_blank" rel="noopener">View case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div>
+        <p class="job__context">Lead designer in a core team of a PM, 1–2 designers and 2 engineering POCs, reporting to the Director and VP of Product Design.</p>
+        <ul class="wins">
+          <li><strong class="tag">Contract renewals.</strong> Redesigned the ICA contract renewal workflow with the PM, engineering and stakeholders from Legal, HR and Finance. Sign-offs went from three departments to one and renewal time from 1–2 months to under a week, an estimated <span class="kpi">$400k per year</span> in savings (calculated by the PM).</li>
+          <li><strong class="tag">Checklist Admin Tool v2.</strong> Rebuilt a legacy compliance tool as a self-service platform for Transaction Operations and Brokers of Record, removing <span class="kpi">100%</span> of the engineering dependency for maintenance. Validated in moderated usability tests with a <span class="kpi">4.8/5 CSAT</span>.</li>
+          <li><strong class="tag">CRM research.</strong> Ran research with 14 participants across agents, admin, marketing and operations staff; the findings put a Multichannel Inbox on the product roadmap.</li>
+          <li><strong class="tag">Multi-brand design system.</strong> Extended the design system with tokens, variables and modes for acquired brands (Christie's, @properties), so designers could re-skin any design in a few clicks. This sped up multi-brand delivery and simplified handoff to engineering.</li>
+          <li><strong class="tag">Alignment.</strong> Drove decisions through PRD reviews with PMs, critiques with Product Design leadership and executive presentations to the Head of Product, and ran Design System Office Hours to drive adoption.</li>
+        </ul>
+        <p class="case-print">Case study: <a href="https://mauroiman.com/work/compass/">mauroiman.com/work/compass</a></p>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="job__meta">
+        <h3>Senior UX/UI Designer</h3>
+        <p class="company">Santex</p>
+        <p class="type">Full-time, client: Cideon &amp; Enify, industrial remote service</p>
+        <p class="dates">Mar 2021 – May 2024</p>
+      </div>
+      <div>
+        <ul class="wins">
+          <li><strong class="tag">Remote field service.</strong> Led design of the MVP for a remote industrial diagnosis service, combining video calls, augmented reality and session recording so technicians could support machine maintenance remotely and keep service running during travel restrictions.</li>
+          <li><strong class="tag">Outcome-driven scope.</strong> Framed the product around reducing mean time to repair (MTTR) and used that goal to prioritize what went into the MVP.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="job__meta">
+        <h3>Product Strategy &amp; Lead Designer</h3>
+        <p class="company">DSA Labs (StatLink)</p>
+        <p class="type">Part-time consulting, sports analytics SaaS, remote with US team</p>
+        <p class="dates">Jul 2020 – Oct 2023</p>
+        <a class="case" href="https://mauroiman.com/work/statlink/" target="_blank" rel="noopener">View case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div>
+        <p class="job__context">Sole designer, working with the engineering lead, the PM, football coaches and sports scientists.</p>
+        <ul class="wins">
+          <li><strong class="tag">Strategic IA pivot.</strong> Convinced engineering and business leadership to move from a rigid 1:1 account model to a multi-role system, even though it meant a backend pivot. It unblocked the roadmap and let users switch profiles on the fly.</li>
+          <li><strong class="tag">Personas.</strong> Defined 7 personas with the whole team, including the CEO, plus client interviews and research into football clubs' business model, and served them all with one navigation framework.</li>
+          <li><strong class="tag">Structured data capture.</strong> Designed Customizable Scorecards so each club could capture the data it needed, which became the product's main differentiator. Redesigned core components to support third-party modules, helping close a <span class="kpi">partnership with Iterpro</span>.</li>
+          <li><strong class="tag">Design Ops.</strong> Built an Atomic Design System for high-density analytics modules and introduced Agile rituals with engineering.</li>
+        </ul>
+        <p class="case-print">Case study: <a href="https://mauroiman.com/work/statlink/">mauroiman.com/work/statlink</a></p>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="job__meta">
+        <h3>Senior Product Designer (Consultant)</h3>
+        <p class="company">Silstech</p>
+        <p class="type">Consulting, client: YPF, energy &amp; logistics</p>
+        <p class="dates">Feb 2019 – Jul 2021</p>
+        <a class="case" href="https://mauroiman.com/work/silstech-ypf/" target="_blank" rel="noopener">View case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div>
+        <p class="job__context">Sole designer on a national fleet safety and logistics platform for YPF and its carriers (~3,500 trucks), with the project manager, software architect, electronics engineer and full-stack developers.</p>
+        <ul class="wins">
+          <li><strong class="tag">Discovery &amp; alignment.</strong> Facilitated workshops and 1:1 interviews with executive and operational staff across YPF's Asset Security, Road Safety, Physical Security and Maintenance areas. Together with the project manager, aligned design decisions with YPF's Security Operations Manager and Fleet Management lead.</li>
+          <li><strong class="tag">Technical trade-offs.</strong> Worked through feasibility and performance trade-offs with the software architect, adjusting design concepts that risked degrading a real-time system without losing what operators needed.</li>
+          <li><strong class="tag">Real-time dashboards.</strong> Designed the operations-center dashboards: fleet position, incident management and incident playback synced with cameras, GPS and telemetry. Real-time reporting replaced driver phone calls as the trigger for the emergency protocol, cutting time to activation by <span class="kpi">35%</span>.</li>
+          <li><strong class="tag">Validation.</strong> Tested dashboard layouts with operators under high-pressure conditions. The platform was part of a fleet-wide safety program that cut road incidents by <span class="kpi">15%</span> (YPF corporate metric, before vs. after rollout).</li>
+          <li><strong class="tag">Field data capture.</strong> Designed the driver app (QR vehicle unlock, trip plans, in-cab incident reporting, critical-only alerts) and supported rollout with progressive training workshops, reaching <span class="kpi">90% driver adoption</span> within 6 months.</li>
+        </ul>
+        <p class="case-print">Case study: <a href="https://mauroiman.com/work/silstech-ypf/">mauroiman.com/work/silstech-ypf</a></p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== Additional experience ===== -->
+  <section class="keep">
+    <div class="sec-head"><span class="num">03</span><h2>Additional <em>Experience</em></h2></div>
+    <div class="archive">
+      <article class="card">
+        <h3>Senior UX/UI Designer</h3>
+        <p class="company">3XM Group (Digital Global Systems)</p>
+        <ul class="wins">
+          <li><strong class="tag">Data-rich tools.</strong> Designed RF spectrum analysis, job scheduling and results reporting tools for a confidential US client, from business analysis to UI kit and documentation.</li>
+          <li><strong class="tag">Mentoring.</strong> Mentored the client's team and the internal team to keep the design-to-dev cycle consistent.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Senior UX/UI Designer</h3>
+        <p class="company">Infovalue (client: Holcim)</p>
+        <ul class="wins">
+          <li><strong class="tag">Workforce app.</strong> Designed a mobile-first HR self-service app for ~1,500 employees nationwide, replacing legacy hardware and decentralizing HR processes.</li>
+          <li><strong class="tag">Field research.</strong> Ran discovery and usability tests with plant and office staff, working with Holcim's Head of Labor Relations.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Education ===== -->
+  <section class="keep">
+    <div class="sec-head"><span class="num">04</span><h2>Education <em>&amp; Languages</em></h2></div>
+    <div class="bg-grid">
+      <div>
+        <h3>Education</h3>
+        <div class="item"><b>Graphic Design</b> <span>Universidad Empresarial Siglo 21</span></div>
+      </div>
+      <div>
+        <h3>Languages</h3>
+        <ul class="langs">
+          <li class="lang">Spanish <em>Native</em></li>
+          <li class="lang">English <em>Advanced</em></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Courses &amp; Certifications</h3>
+        <ul class="courses">
+          <li class="item"><b>Ethical, Human-Centric AI Design</b> <span>LinkedIn Learning</span></li>
+          <li class="item"><b>Design Metrics</b> <span>Sol Mesz</span></li>
+          <li class="item"><b>Product Design</b> <span>Sol Mesz</span></li>
+          <li class="item"><b>UX Seniority</b> <span>Santiago Bustelo</span></li>
+          <li class="item"><b>UI Design as Natural, Intuitive Conversations</b> <span>Everett McKay</span></li>
+          <li class="item"><b>Introducir y hacer madurar UX dentro de una organización</b> <span>Juan Manuel Carraro</span></li>
+          <li class="item"><b>Interaction South America</b> <span>Conference, Buenos Aires</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Clients ===== -->
+  <section class="keep">
+    <div class="sec-head"><span class="num">05</span><h2>Trusted <em>by</em></h2></div>
+    <ul class="clients">
+      <li>Compass</li><li>YPF</li><li>Cideon &amp; Enify (Friedhelm LOH Group)</li><li>Holcim</li><li>Silstech</li><li>Santex</li><li>DSA Labs</li><li>3XM Group</li><li>Datria360</li>
+    </ul>
+  </section>
+
+  <footer class="foot">
+    <p>Let's build something <em>meaningful</em>.</p>
+    <a href="https://mauroiman.com/">Full portfolio at mauroiman.com</a>
+    <div class="wordmark" aria-hidden="true">Im<span>á</span>n</div>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme');
+  try{var t=localStorage.getItem('mi-theme'); if(t) root.setAttribute('data-theme',t);}catch(e){}
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark' ||
+      (!root.getAttribute('data-theme') && matchMedia('(prefers-color-scheme: dark)').matches);
+    var next=dark?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('mi-theme',next);}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
