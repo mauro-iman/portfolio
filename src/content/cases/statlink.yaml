@@ -50,7 +50,7 @@ en:
   role: Product strategy and lead designer
   scope: Strategy · Information architecture · Design system
   team: Independent consulting for DSA Labs
-  timeline: Mid 2020 – Late 2023
+  timeline: July 2020 – October 2023
   coverAlt: StatLink product cover
   metrics:
     - { value: "7", label: "personas mapped, from club directors to scouts" }
@@ -103,7 +103,7 @@ es:
   role: Estrategia de producto y lead designer
   scope: Estrategia · Arquitectura de información · Design system
   team: Consultoría independiente para DSA Labs
-  timeline: Mediados de 2020 – fines de 2023
+  timeline: Julio de 2020 – octubre de 2023
   coverAlt: Portada del producto StatLink
   metrics:
     - { value: "7", label: "personas definidas, de directores de club a scouts" }
