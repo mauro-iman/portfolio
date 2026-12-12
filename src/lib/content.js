@@ -40,6 +40,8 @@ const cardKeys = (c, l) => {
     [`case.${c.slug}.t`]: c.title,
     [`case.${c.slug}.s`]: d.summary,
     [`case.${c.slug}.m`]: d.homeMetricLabel,
+    [`case.${c.slug}.tm`]: d.homeTeam || '',
+    [`case.${c.slug}.mn`]: d.homeMetricNote || '',
     [`case.${c.slug}.hl`]: d.highlight,
     [`case.${c.slug}.r`]: d.role
   };
@@ -57,9 +59,15 @@ const caseKeys = (c, l) => {
     'c.ref.q': d.reflection, 'c.ref.next': `${s['c.whatnext']}: ${d.next}`,
     ...(d.demo || {})
   };
-  d.metrics.forEach((m, i) => { o[`c.mv${i + 1}`] = m.value; o[`c.m${i + 1}`] = m.label; });
+  d.metrics.forEach((m, i) => { o[`c.mv${i + 1}`] = m.value; o[`c.m${i + 1}`] = m.label; if (m.tag) o[`c.mt${i + 1}`] = m.tag; });
+  (d.initiatives || []).forEach((x, i) => Object.assign(o, { [`c.in${i}.n`]: x.name, [`c.in${i}.p`]: x.problem, [`c.in${i}.d`]: x.did, [`c.in${i}.r`]: x.result }));
   d.story.chapters.forEach((ch, i) => { const n = i + 1; Object.assign(o, { [`c.s${n}.k`]: ch.kicker, [`c.s${n}.h`]: ch.title, [`c.s${n}.p`]: ch.text, [`c.s${n}.ph`]: ch.data }); });
   d.work.items.forEach((w, i) => { const n = i + 1; Object.assign(o, { [`c.w${n}.h`]: w.title, [`c.w${n}.p`]: w.text, [`c.w${n}.ph`]: w.screen }); });
+  /* Optional deep-dive blocks: process (problem → outcome), team and decisions, how each metric was measured, dashboards */
+  if (d.process) { o['c.pr.h'] = d.process.title; d.process.steps.forEach((x, i) => Object.assign(o, { [`c.pr${i}.k`]: x.kicker, [`c.pr${i}.h`]: x.title, [`c.pr${i}.p`]: x.text })); }
+  if (d.collab) { o['c.tm.h'] = d.collab.title; d.collab.rows.forEach((x, i) => Object.assign(o, { [`c.tm${i}.k`]: x.k, [`c.tm${i}.v`]: x.v })); }
+  if (d.measured) { o['c.ms.h'] = d.measured.title; d.measured.items.forEach((x, i) => Object.assign(o, { [`c.ms${i}.v`]: x.value, [`c.ms${i}.l`]: x.label, [`c.ms${i}.p`]: x.text })); }
+  if (d.dashboards) { o['c.db.h'] = d.dashboards.title; o['c.db.p'] = d.dashboards.text; d.dashboards.items.forEach((x, i) => Object.assign(o, { [`c.db${i}.h`]: x.title, [`c.db${i}.p`]: x.text })); }
   (c.screens || []).forEach((g, i) => { o[`c.g${i}`] = g[l]; });
   (c.phones || []).forEach((g, i) => { o[`c.p${i}`] = g[l]; });
   /* image alt text: the gallery caption when the image is also in the gallery, else the workstream title */

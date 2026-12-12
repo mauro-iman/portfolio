@@ -1,7 +1,7 @@
-# Estética Link event platform. group: building → "Building now" on the home.
+# Estética Link event platform. group: work → page + link in "More work".
 title: Estética Link
 order: 2
-group: building
+group: work
 url: https://esteticalink.com/
 coverImage: cover-hero.webp
 # coverVideo replaces the cover on the home card; pageVideo is the cover video at the top of this page.

@@ -45,13 +45,30 @@ const minis = {
       <div class="side"><h2 class="label" id="glance-h" data-i="c.glance">{t('c.glance')}</h2></div>
       <div class="main">
         <div class="c-metrics">
-          {d.metrics.map((m, i) => <div><b data-i={`c.mv${i + 1}`}>{m.value}</b><span data-i={`c.m${i + 1}`}>{m.label}</span></div>)}
+          {d.metrics.map((m, i) => <div><b data-i={`c.mv${i + 1}`}>{m.value}</b><span data-i={`c.m${i + 1}`}>{m.label}</span>{m.tag && <em class="label c-mtag" data-i={`c.mt${i + 1}`}>{m.tag}</em>}</div>)}
         </div>
-        <dl class="c-tldr">
-          {[['p', 'c.q.p'], ['d', 'c.q.d'], ['r', 'c.q.r']].map(([k, key]) => <div><dt class="label" data-i={key}>{t(key)}</dt><dd data-i={`${key}V`}>{t(`${key}V`)}</dd></div>)}
-        </dl>
+        {!d.initiatives && (
+          <dl class="c-tldr">
+            {[['p', 'c.q.p'], ['d', 'c.q.d'], ['r', 'c.q.r']].map(([k, key]) => <div><dt class="label" data-i={key}>{t(key)}</dt><dd data-i={`${key}V`}>{t(`${key}V`)}</dd></div>)}
+          </dl>
+        )}
       </div>
     </div></div>
+    {d.initiatives && (
+      <div class="wrap">
+        <table class="c-inits rv">
+          <thead><tr>{['c.in.k', 'c.q.p', 'c.q.d', 'c.q.r'].map(k => <th scope="col" class="label" data-i={k}>{t(k)}</th>)}</tr></thead>
+          <tbody>
+            {d.initiatives.map((x, i) => (
+              <tr>
+                <th scope="row" data-i={`c.in${i}.n`}>{x.name}</th>
+                {[['p', 'c.q.p'], ['d', 'c.q.d'], ['r', 'c.q.r']].map(([k, key]) => <td><span class="label c-in-k" aria-hidden="true" data-i={key}>{t(key)}</span><span data-i={`c.in${i}.${k}`}>{x[{ p: 'problem', d: 'did', r: 'result' }[k]]}</span></td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
   </section>
 
   <section class="sec" id="chapters" aria-labelledby="chap-h">
@@ -81,6 +98,39 @@ const minis = {
     </div>
   </section>
 
+  {d.process && (
+    <section class="sec" id="process" aria-labelledby="pr-h">
+      <div class="wrap"><div class="grid">
+        <div class="side rv"><span class="label" data-i="c.proc">{t('c.proc')}</span></div>
+        <div class="main">
+          <h2 class="c-h2 rv" id="pr-h" data-i="c.pr.h">{t('c.pr.h')}</h2>
+          <ol class="c-proc">
+            {d.process.steps.map((x, i) => (
+              <li class="rv">
+                <span class="label"><span class="c-proc-n">{String(i + 1).padStart(2, '0')}</span><span data-i={`c.pr${i}.k`}>{t(`c.pr${i}.k`)}</span></span>
+                <div><h3 data-i={`c.pr${i}.h`}>{t(`c.pr${i}.h`)}</h3><p data-i={`c.pr${i}.p`}>{t(`c.pr${i}.p`)}</p></div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </div></div>
+    </section>
+  )}
+
+  {d.collab && (
+    <section class="sec" id="team" aria-labelledby="tm-h">
+      <div class="wrap"><div class="grid rv">
+        <div class="side"><span class="label" data-i="c.team">{t('c.team')}</span></div>
+        <div class="main">
+          <h2 class="c-h2" id="tm-h" data-i="c.tm.h">{t('c.tm.h')}</h2>
+          <dl class="c-tldr c-team">
+            {d.collab.rows.map((x, i) => <div><dt class="label" data-i={`c.tm${i}.k`}>{t(`c.tm${i}.k`)}</dt><dd data-i={`c.tm${i}.v`}>{t(`c.tm${i}.v`)}</dd></div>)}
+          </dl>
+        </div>
+      </div></div>
+    </section>
+  )}
+
   <section class="sec" id="did" aria-labelledby="did-h">
     <div class="wrap"><div class="grid">
       <div class="side rv"><span class="label" data-i="c.did">{t('c.did')}</span></div>
@@ -102,6 +152,41 @@ const minis = {
       </div>
     </div></div>
   </section>
+
+  {d.dashboards && (
+    <section class="sec" id="dashboards" aria-labelledby="db-h">
+      <div class="wrap"><div class="grid">
+        <div class="side rv"><span class="label" data-i="c.dash">{t('c.dash')}</span></div>
+        <div class="main">
+          <h2 class="c-h2 rv" id="db-h" data-i="c.db.h">{t('c.db.h')}</h2>
+          <p class="c-next-p rv" data-i="c.db.p">{t('c.db.p')}</p>
+          <div class={`c-work n${d.dashboards.items.length}`}>
+            {d.dashboards.items.map((x, i) => { const src = img(c.slug, (c.dashImages || [])[i]); return (
+              <article class="c-ws rv">
+                {src && <div class={`mat has-img fit-${fit(src)}`}><Image src={src} alt={x.title} data-ia={`c.db${i}.h`} widths={[400, 800]} sizes="(max-width: 760px) 90vw, 440px" format="webp" loading="lazy" decoding="async" /></div>}
+                <h3><span class="tilde" aria-hidden="true"></span><span data-i={`c.db${i}.h`}>{t(`c.db${i}.h`)}</span></h3>
+                <p data-i={`c.db${i}.p`}>{t(`c.db${i}.p`)}</p>
+              </article>
+            ); })}
+          </div>
+        </div>
+      </div></div>
+    </section>
+  )}
+
+  {d.measured && (
+    <section class="sec" id="measured" aria-labelledby="ms-h">
+      <div class="wrap"><div class="grid rv">
+        <div class="side"><span class="label" data-i="c.meas">{t('c.meas')}</span></div>
+        <div class="main">
+          <h2 class="c-h2" id="ms-h" data-i="c.ms.h">{t('c.ms.h')}</h2>
+          <ul class="c-meas">
+            {d.measured.items.map((x, i) => <li><b data-i={`c.ms${i}.v`}>{t(`c.ms${i}.v`)}</b><div><h3 data-i={`c.ms${i}.l`}>{t(`c.ms${i}.l`)}</h3><p data-i={`c.ms${i}.p`}>{t(`c.ms${i}.p`)}</p></div></li>)}
+          </ul>
+        </div>
+      </div></div>
+    </section>
+  )}
 
   {(c.screens?.length || c.phones?.length) ? <><Gallery c={c} t={t} /><Lightbox t={t} /></> : null}
 

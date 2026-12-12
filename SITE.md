@@ -70,7 +70,7 @@ Placeholders in brackets must be replaced before launch.
 | work.label | Selected work | Trabajos seleccionados |
 | work.h2 | Three products, three different kinds of hard. | Tres productos, tres tipos de desafío. |
 | case.compass.t | Compass | Compass |
-| case.compass.s | Design at the scale of a $17B company built on acquisitions: compliance operations, CRM research and a design system that absorbs new brands. | Diseño a la escala de una empresa de USD 17B que crece por adquisiciones: operaciones de compliance, research de CRM y un design system que absorbe marcas nuevas. |
+| case.compass.s | Design for a real estate company that grows through acquisitions: compliance operations, CRM research and a design system that absorbs new brands. | Diseño para una inmobiliaria que crece a base de adquisiciones: operaciones de compliance, research de CRM y un design system que absorbe marcas nuevas. |
 | case.ypf.t | Silstech · YPF | Silstech · YPF |
 | case.ypf.s | A national logistics and safety platform, designed from zero for Argentina's leading energy company and its carriers. | Una plataforma nacional de logística y seguridad, diseñada desde cero para la principal energética de Argentina y sus transportistas. |
 | case.statlink.t | StatLink | StatLink |

@@ -4,7 +4,9 @@ Decisions about how the work and the person are framed across the site, LinkedIn
 
 ## Titles and roles
 
-- Datria360: "Co-founder · Product & Design Lead" everywhere (site, LinkedIn, CV), for consistency.
+- Datria360: "Product Design Lead", September 2025 – present, everywhere (site, LinkedIn, CV). Not "Co-founder", so it does not read as being part of the founding team or a partner. On the home it is a short "AI in practice" section about trust and errors, not a main case.
+- Enterprise work leads (Compass, Silstech · YPF, StatLink), and every case says who the work was done with and who measured each metric.
+- The site email is hi@mauroiman.com; the CV uses the personal address.
 - Sensatica LLC is not presented as an agency. Consulting work is told by role: StatLink and UPSL appear as "independent consulting".
 
 ## What counts as a case
@@ -16,7 +18,7 @@ Decisions about how the work and the person are framed across the site, LinkedIn
 
 ## Availability
 
-- "Open to senior, staff and founding product design roles." Principal reads as implied by staff; "full-time" was dropped so founding roles are not excluded.
+- "Open to senior, staff, principal and founding product design roles." If it gets too long somewhere, drop "founding" first. "full-time" was dropped so founding roles are not excluded.
 - Location: Córdoba, Argentina, working worldwide. More than 20 years of experience.
 
 ## Changelog

@@ -49,12 +49,29 @@ const minis = {
                 <span class="label case-k" data-i={`case.${c.slug}.k`}>{t(`case.${c.slug}.k`)}</span>
                 <h3 data-i={`case.${c.slug}.t`}>{c.title}</h3>
                 <p data-i={`case.${c.slug}.s`}>{t(`case.${c.slug}.s`)}</p>
-                <div class="metric"><b>{c.homeMetric}</b><span data-i={`case.${c.slug}.m`}>{t(`case.${c.slug}.m`)}</span></div>
+                {c.en.homeTeam && <p class="case-team" data-i={`case.${c.slug}.tm`}>{t(`case.${c.slug}.tm`)}</p>}
+                <div class="metric"><b>{c.homeMetric}</b><span data-i={`case.${c.slug}.m`}>{t(`case.${c.slug}.m`)}</span>{c.en.homeMetricNote && <small class="metric-src" data-i={`case.${c.slug}.mn`}>{t(`case.${c.slug}.mn`)}</small>}</div>
                 <span class="read" data-i="case.read">{t('case.read')}</span>
               </div>
             </a>
           </article>
         ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="more" aria-labelledby="more-h">
+    <div class="wrap">
+      <div class="grid rv">
+        <div class="side"><span class="label" data-i="more.label">{t('more.label')}</span></div>
+        <div class="main">
+          <h2 class="more-h" id="more-h" data-i="more.h2">{t('more.h2')}</h2>
+          <ul class="archive">
+            {more.map(p => (
+              <li><a href={url(lang, `work/${p.slug}/`)} data-l={`work/${p.slug}/`}><b>{p.title}</b><span class="label" data-i={`proj.${p.slug}.k`}>{t(`proj.${p.slug}.k`)}</span></a></li>
+            ))}
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -68,7 +85,7 @@ const minis = {
           <p class="sub" data-i="bld.sub">{t('bld.sub')}</p>
         </div>
       </div>
-      <div class="bld">
+      <div class="bld ai">
         {building.map(p => (
           <article class={`case rv${p.coverVideo ? ' has-vid' : ''}`}>
             <a class="case-link" href={url(lang, `work/${p.slug}/`)} data-l={`work/${p.slug}/`}>
@@ -92,22 +109,9 @@ const minis = {
             {p.coverVideo && <button type="button" class="vid-tg" data-vid-tg><span class="vid-ic" aria-hidden="true"></span><span class="vh" data-i="vid.pause">{t('vid.pause')}</span></button>}
           </article>
         ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="more" aria-labelledby="more-h">
-    <div class="wrap">
-      <div class="grid rv">
-        <div class="side"><span class="label" data-i="more.label">{t('more.label')}</span></div>
-        <div class="main">
-          <h2 class="more-h" id="more-h" data-i="more.h2">{t('more.h2')}</h2>
-          <ul class="archive">
-            {more.map(p => (
-              <li><a href={url(lang, `work/${p.slug}/`)} data-l={`work/${p.slug}/`}><b>{p.title}</b><span class="label" data-i={`proj.${p.slug}.k`}>{t(`proj.${p.slug}.k`)}</span></a></li>
-            ))}
-          </ul>
-        </div>
+        <ul class="ai-list">
+          {[1, 2, 3, 4].map(n => <li><h3><span class="tilde" aria-hidden="true"></span><span data-i={`ai.${n}.t`}>{t(`ai.${n}.t`)}</span></h3><p data-i={`ai.${n}.p`}>{t(`ai.${n}.p`)}</p></li>)}
+        </ul>
       </div>
     </div>
   </section>

@@ -39,11 +39,11 @@ en:
   tab.60: 60 s
   hero.gloss: imán /iˈman/ — Spanish for <i>magnet</i>
   hero.h1: I design products people are drawn to.
-  hero.lead: Product designer who builds. I turn complex operations into products people trust, from 0→1 platforms to design systems at scale.
+  hero.lead: Product designer who builds, from discovery to shipped code. I work alongside product, engineering and operations teams to turn complex workflows into products people trust.
   hero.cta1: See selected work
   hero.cta2: Short on time? 60 s
   hero.loc: Córdoba, Argentina · Working worldwide
-  hero.avail: Open to senior, staff and founding product design roles
+  hero.avail: Open to senior, staff, principal and founding product design roles
   work.label: Selected work
   work.h2: Three products, three different kinds of hard.
   case.read: Read the case
@@ -55,9 +55,9 @@ en:
   hl.who: Who
   hl.who.ph: "20+ years · Córdoba, Argentina · Working worldwide"
   hl.lead.k: How I lead
-  hl.lead.h: Small teams, real ownership.
-  hl.lead.p: "I led the UPSL account and its small product team, from contracts and budgets to delivery. At StatLink I hired the backend developer and set up the team’s agile rituals. At RF Solutions I mentored the team and the client in UI/UX."
-  hl.lead.ph: "Team lead · Hiring · Client relationship · Mentoring"
+  hl.lead.h: Influence, not title.
+  hl.lead.p: "At Compass I agreed scope and timelines with PMs and presented outcomes to the Head of Product. At YPF I aligned expectations through design, workshops and brainstorming to simplify complex processes, and validated the designs with users from YPF and from the fuel logistics companies on the platform. At StatLink I convinced engineering and business that a new information architecture was worth a backend pivot."
+  hl.lead.ph: "Workshops · Stakeholder alignment · Design System Office Hours · Mentoring"
   hl.range.k: Range
   hl.range.h: Twenty years, many industries.
   hl.range.p: "PropTech, energy, logistics, fintech, healthcare, industry and sports, with teams like Compass, YPF, Holcim and UPSL. From enterprise teams to my own products."
@@ -66,15 +66,15 @@ en:
   hl.left: s left
   hl.done: Done
   hl.aria: Mauro’s highlights. Scroll to advance.
-  cap.label: What I do
-  cap.h2: Strategy, design and code in one person.
-  cap.sub: Fewer handoffs, faster decisions, products that ship as designed.
-  cap.1.t: Product strategy
-  cap.1.p: Research, discovery and the hard prioritization calls that turn a vague goal into a plan.
-  cap.2.t: Product & systems design
-  cap.2.p: Flows, interfaces and design systems for complex, data-heavy operations.
-  cap.3.t: Front-end build
-  cap.3.p: Production UI and high-fidelity prototypes, so the product ships the way it was designed.
+  cap.label: How I work
+  cap.h2: End to end, never alone.
+  cap.sub: I own the process from research to shipped UI, and I bring product, engineering and the people who run the operation into every decision.
+  cap.1.t: Align before designing
+  cap.1.p: Workshops and interviews with stakeholders and field experts, so everyone agrees on the problem and where to start.
+  cap.2.t: Iterate with the team
+  cap.2.p: Early prototypes reviewed with PMs until we’re aligned, and trade-offs worked through with engineering, like real-time performance.
+  cap.3.t: Ship it as designed
+  cap.3.p: Specs, UI kits, front-end code and Office Hours, so engineering builds what we agreed and teams adopt it.
   teams.label: Teams I’ve designed with
   portrait: "Mauro Imán explaining an idea during a work session"
   vid.pause: Pause video
@@ -94,7 +94,7 @@ en:
   cta.selMsg: Email selected. Press Ctrl+C or ⌘C to copy.
   foot.now: Now
   foot.in: in Córdoba, Argentina
-  foot.avail: Open to senior, staff and founding product design roles.
+  foot.avail: Open to senior, staff, principal and founding product design roles.
   foot.site: Site
   foot.else: Elsewhere
   foot.colophon: Colophon
@@ -132,16 +132,29 @@ en:
   c.ref: Reflection
   c.next: Next case
   c.whatnext: What I’d do next
+  c.proc: Process
+  c.team: Team & decisions
+  c.dash: Dashboards
+  c.meas: How we measured it
+  c.in.k: Initiative
   c.doc.suffix: Case study · Mauro Imán
   c.label: Case study
   c.chapters: Chapters
   c.nextAria: Next case
   doc.home: Mauro Imán — Product designer
-  doc.desc: Product designer who builds. I turn complex operations into products people trust, from 0→1 platforms to design systems at scale.
+  doc.desc: Product designer who builds, from discovery to shipped code. I work alongside product, engineering and operations teams to turn complex workflows into products people trust.
   hl.impact: Impact
-  bld.label: Building now
-  bld.h2: Two products, built end to end this year.
-  bld.sub: From discovery and user interviews to code in production with agentic tools, and then selling it. Now I want to bring that to a team and to products at scale.
+  bld.label: AI in practice
+  bld.h2: An AI assistant that knows its limits.
+  bld.sub: In Datria360, an assistant books appointments on WhatsApp for beauty and health clinics. Most of the design went into how it behaves when it isn’t sure.
+  ai.1.t: It asks before it guesses
+  ai.1.p: When a request is ambiguous, it asks a follow-up question to understand what the patient means.
+  ai.2.t: It says when it doesn’t know
+  ai.2.p: If it isn’t sure, or the topic is outside what it’s allowed to handle, it says so and offers to pass the chat to a person.
+  ai.3.t: It hands off to a person
+  ai.3.p: When it has no answer, detects frustration or the patient asks for it, the staff get a visual and sound alert and the assistant pauses until someone reactivates it, or 24 hours after the last message.
+  ai.4.t: It only offers real slots
+  ai.4.p: Bookings and rescheduling run through deterministic functions that validate the patient’s details and offer only times that are actually free.
   bld.read: See the product
   more.label: More work
   more.h2: Other projects
@@ -175,11 +188,11 @@ es:
   tab.60: 60 s
   hero.gloss: imán /iˈman/ — lo que atrae
   hero.h1: Diseño productos que atraen.
-  hero.lead: Diseñador de producto que también construye. Convierto operaciones complejas en productos confiables, desde plataformas 0→1 hasta design systems a escala.
+  hero.lead: Diseñador de producto que también construye, del discovery al código en producción. Trabajo junto a equipos de producto, ingeniería y operaciones para convertir procesos complejos en productos confiables.
   hero.cta1: Ver trabajos
   hero.cta2: ¿Poco tiempo? 60 s
   hero.loc: Córdoba, Argentina · Trabajo en todo el mundo
-  hero.avail: Disponible para roles de diseño de producto senior, staff y founding
+  hero.avail: Disponible para roles de diseño de producto senior, staff, principal y founding
   work.label: Trabajos seleccionados
   work.h2: Tres productos, tres tipos de desafío.
   case.read: Leer el caso
@@ -191,9 +204,9 @@ es:
   hl.who: Quién
   hl.who.ph: "Más de 20 años · Córdoba, Argentina · Trabajo en todo el mundo"
   hl.lead.k: Cómo lidero
-  hl.lead.h: Equipos chicos, responsabilidad real.
-  hl.lead.p: "Lideré la cuenta de UPSL y su equipo chico de producto, desde contratos y presupuestos hasta la entrega. En StatLink contraté al desarrollador backend y armé los rituales ágiles del equipo. En RF Solutions fui mentor de UI/UX del equipo y del cliente."
-  hl.lead.ph: "Liderazgo de equipo · Contratación · Relación con el cliente · Mentoría"
+  hl.lead.h: Influencia, no cargo.
+  hl.lead.p: "En Compass acordaba alcance y plazos con los PMs y presentaba resultados al Head of Product. En YPF alineé expectativas a través del diseño, workshops y brainstorming para simplificar procesos complejos, y validé los diseños con usuarios de YPF y de las empresas de logística de combustible que usan la plataforma. En StatLink convencí a ingeniería y negocio de que una nueva arquitectura de información valía un pivot en el backend."
+  hl.lead.ph: "Workshops · Alineación de stakeholders · Design System Office Hours · Mentoría"
   hl.range.k: Recorrido
   hl.range.h: Veinte años, muchas industrias.
   hl.range.p: "PropTech, energía, logística, fintech, salud, industria y deportes, con equipos como Compass, YPF, Holcim y UPSL. De equipos de grandes empresas a mis propios productos."
@@ -202,15 +215,15 @@ es:
   hl.left: s restantes
   hl.done: Listo
   hl.aria: Highlights de Mauro. Desplazá para avanzar.
-  cap.label: Qué hago
-  cap.h2: Estrategia, diseño y código en una sola persona.
-  cap.sub: Menos traspasos, decisiones más rápidas y productos que salen como se diseñaron.
-  cap.1.t: Estrategia de producto
-  cap.1.p: Research, discovery y las decisiones de prioridad que convierten un objetivo difuso en un plan.
-  cap.2.t: Diseño de producto y sistemas
-  cap.2.p: Flujos, interfaces y design systems para operaciones complejas y con muchos datos.
-  cap.3.t: Desarrollo front-end
-  cap.3.p: UI de producción y prototipos de alta fidelidad, para que el producto salga como se diseñó.
+  cap.label: Cómo trabajo
+  cap.h2: De punta a punta, nunca solo.
+  cap.sub: Me encargo del proceso del research a la UI en producción, y sumo a producto, ingeniería y a quienes operan el negocio en cada decisión.
+  cap.1.t: Alinear antes de diseñar
+  cap.1.p: Workshops y entrevistas con stakeholders y expertos de campo, para que todos coincidan en el problema y en por dónde empezar.
+  cap.2.t: Iterar con el equipo
+  cap.2.p: Prototipos tempranos revisados con los PMs hasta estar alineados, y trade-offs resueltos con ingeniería, como la performance en tiempo real.
+  cap.3.t: Que salga como se diseñó
+  cap.3.p: Specs, UI kits, código front-end y Office Hours, para que ingeniería construya lo acordado y los equipos lo adopten.
   teams.label: Equipos con los que diseñé
   portrait: "Mauro Imán explicando una idea en una sesión de trabajo"
   vid.pause: Pausar video
@@ -230,7 +243,7 @@ es:
   cta.selMsg: Email seleccionado. Copialo con Ctrl+C o ⌘C.
   foot.now: Ahora
   foot.in: en Córdoba, Argentina
-  foot.avail: Disponible para roles de diseño de producto senior, staff y founding.
+  foot.avail: Disponible para roles de diseño de producto senior, staff, principal y founding.
   foot.site: Sitio
   foot.else: En otros lados
   foot.colophon: Colofón
@@ -268,16 +281,29 @@ es:
   c.ref: Reflexión
   c.next: Siguiente caso
   c.whatnext: Qué haría después
+  c.proc: Proceso
+  c.team: Equipo y decisiones
+  c.dash: Tableros
+  c.meas: Cómo lo medimos
+  c.in.k: Iniciativa
   c.doc.suffix: Caso de estudio · Mauro Imán
   c.label: Caso de estudio
   c.chapters: Capítulos
   c.nextAria: Siguiente caso
   doc.home: Mauro Imán — Diseñador de producto
-  doc.desc: Diseñador de producto que también construye. Convierto operaciones complejas en productos confiables, desde plataformas 0→1 hasta design systems a escala.
+  doc.desc: Diseñador de producto que también construye, del discovery al código en producción. Trabajo junto a equipos de producto, ingeniería y operaciones para convertir procesos complejos en productos confiables.
   hl.impact: Impacto
-  bld.label: Lo que estoy construyendo
-  bld.h2: Dos productos, construidos de punta a punta este año.
-  bld.sub: Del discovery y las entrevistas con usuarios al código en producción con herramientas agénticas, y después venderlo. Ahora quiero llevar eso a un equipo y a productos con escala.
+  bld.label: IA en la práctica
+  bld.h2: Un asistente con IA que conoce sus límites.
+  bld.sub: En Datria360, un asistente agenda turnos por WhatsApp para centros de belleza y salud. La mayor parte del diseño está en cómo se comporta cuando no está seguro.
+  ai.1.t: Pregunta antes de suponer
+  ai.1.p: Ante un pedido ambiguo, repregunta para entender qué quiere el paciente.
+  ai.2.t: Dice cuando no sabe
+  ai.2.p: Si no está seguro, o el tema está fuera de lo que puede responder, lo dice y ofrece derivar la conversación a una persona.
+  ai.3.t: Deriva a una persona
+  ai.3.p: Cuando no tiene respuesta, detecta frustración o el paciente lo pide, el staff recibe una alerta visual y sonora, y el asistente se pausa hasta que alguien lo reactive o pasen 24 horas del último mensaje.
+  ai.4.t: Solo ofrece horarios reales
+  ai.4.p: Las reservas y reprogramaciones pasan por funciones deterministas que validan los datos del paciente y solo ofrecen horarios realmente libres.
   bld.read: Ver el producto
   more.label: Más trabajos
   more.h2: Otros proyectos
