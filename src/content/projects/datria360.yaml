@@ -1,4 +1,4 @@
-# Datria360. group: building → "Building now" on the home. Text in [brackets] is still a placeholder.
+# Datria360. group: building → "AI in practice" on the home. Text in [brackets] is still a placeholder.
 title: Datria360
 order: 1
 group: building
@@ -20,11 +20,11 @@ en:
   coverAlt: "Datria360 appointments: a weekly calendar filtered by branch, professional and status"
   videoAlt: "Datria360 on a phone: installing the app from the browser"
   sector: "B2B SaaS · Beauty and aesthetics"
-  years: "2026"
+  years: "2025–2026"
   summary: "A growth platform for beauty and aesthetic businesses: it fills the calendar, runs the daily operation and brings clients back, with an AI assistant on WhatsApp."
-  role: "Co-founder · Product & Design Lead"
-  timeline: "2026 – present"
-  team: "Co-founded with Patricia Abdon"
+  role: "Product Design Lead"
+  timeline: "September 2025 – present"
+  team: "With Patricia Abdon"
   didLabel: "Hats I wore"
   did:
     - "Product discovery"
@@ -86,11 +86,11 @@ es:
   coverAlt: "Citas en Datria360: agenda semanal filtrada por sucursal, profesional y estado"
   videoAlt: "Datria360 en un celular: instalar la app desde el navegador"
   sector: "SaaS B2B · Belleza y estética"
-  years: "2026"
+  years: "2025–2026"
   summary: "Una plataforma de crecimiento para negocios de belleza y estética: llena la agenda, ordena la operación diaria y trae clientes de vuelta, con un asistente con IA en WhatsApp."
-  role: "Co-founder · Product & Design Lead"
-  timeline: "2026 – hoy"
-  team: "Cofundado con Patricia Abdon"
+  role: "Product Design Lead"
+  timeline: "Septiembre de 2025 – hoy"
+  team: "Con Patricia Abdon"
   didLabel: "Los sombreros que usé"
   did:
     - "Product discovery"

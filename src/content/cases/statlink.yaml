@@ -44,6 +44,8 @@ en:
   years: 2020–2023
   summary: The information architecture pivot that reshaped a platform for coaches, players and scouts.
   homeMetricLabel: personas behind one account model
+  homeTeam: "With the engineering lead, the PM, coaches and sports scientists"
+  homeMetricNote: "Defined with the whole team, including the CEO, plus client interviews"
   highlight: One account, many profiles, across 7 personas
   role: Product strategy and lead designer
   scope: Strategy · Information architecture · Design system
@@ -95,6 +97,8 @@ es:
   years: 2020–2023
   summary: El pivot de arquitectura de información que transformó una plataforma para entrenadores, jugadores y scouts.
   homeMetricLabel: personas detrás de un solo modelo de cuenta
+  homeTeam: "Con el líder de ingeniería, el PM, entrenadores y científicos deportivos"
+  homeMetricNote: "Definidas con todo el equipo, incluido el CEO, y entrevistas con clientes"
   highlight: Una cuenta, varios perfiles, para 7 personas
   role: Estrategia de producto y lead designer
   scope: Estrategia · Arquitectura de información · Design system

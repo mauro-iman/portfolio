@@ -9,6 +9,8 @@ homeMetric: "−15%"
 # the workstreams in order (null keeps the drawing); screens and phones fill the gallery, captions in EN/ES.
 coverImage: cover-tv-wall.png
 workImages: [01-incidentes.png, 03-playback.png, 02-pos-flota.png, mob-04.png]
+# dashImages go with the dashboards block items, in order.
+dashImages: [00-dashboard.png, 02-pos-flota.png, 01-incidente-detalle.png, 03-playback.png]
 screens:
   - { file: 01-login.png, en: "Login", es: "Inicio de sesión" }
   - { file: 00-dashboard.png, en: "Dashboard", es: "Tablero" }
@@ -36,6 +38,8 @@ en:
   years: 2019–2021
   summary: A national logistics and safety platform, designed from zero for Argentina’s leading energy company and its carriers.
   homeMetricLabel: road incidents
+  homeTeam: "With Silstech’s PM and software architect, and YPF’s security and fleet leads"
+  homeMetricNote: "YPF corporate metric, before vs. after rollout"
   highlight: 15% fewer road incidents · 35% faster emergency response
   role: Senior product designer at Silstech (client YPF)
   scope: Product strategy · Control tower · Driver app · Incident management
@@ -44,18 +48,18 @@ en:
   coverAlt: Silstech · YPF product cover
   metrics:
     - { value: "−15%", label: road incidents }
-    - { value: "+35%", label: faster emergency response times }
-    - { value: "90%", label: adoption among field workers in the first six months }
-  problem: Thousands of trucks and IoT sensors across the country, run by many carriers with their own tools, and no single live view of trips, incidents and compliance.
+    - { value: "+35%", label: faster activation of YPF’s emergency protocol }
+    - { value: "90%", label: of drivers adopted the app within six months }
+  problem: About 3,500 trucks and their IoT sensors across the country, run by many carriers with their own tools, and no single live view of trips, incidents and compliance.
   did: Designed from zero a national platform — a system of record for traceability, incident management with playback, real-time fleet telemetry and a safety-first app for drivers.
-  result: 15% fewer road incidents, emergency response 35% faster and 90% adoption among field staff within six months.
+  result: 15% fewer road incidents, emergency protocol activated 35% faster and 90% of drivers on the app within six months.
   story:
-    title: From radio and paper to one live map.
+    title: From phone calls to one live map.
     chapters:
       - kicker: Problem
         title: A national operation with no single view.
         text: Fuel moves across the country through many carriers, each with its own way of dispatching, reporting and checking trucks. YPF needed to see every trip and every incident as it happened, not after.
-        data: → Thousands of vehicles and IoT sensors nationwide
+        data: → ~3,500 trucks and their IoT sensors nationwide
       - kicker: Decision
         title: Start from the driver, then give the operation one source of truth.
         text: Instead of digitizing every form, we designed around the trip — a mobile app built for the road feeds a system of record where YPF and its carriers see the same live state.
@@ -83,6 +87,64 @@ en:
         title: Safety-first mobile app
         text: QR login, trip plan, incident reporting, customer proximity alerts and fuel distribution, designed for drivers on the road. 90% adoption in six months.
         screen: "[screen: driver trip flow]"
+  process:
+    title: "One platform, from problem to rollout."
+    steps:
+      - kicker: "Problem"
+        title: "Every carrier, its own way."
+        text: "About 3,500 trucks, many carriers and no shared view of trips, incidents and compliance. Control found out about a road incident only when the driver called."
+      - kicker: "Research"
+        title: "Workshops and interviews across YPF."
+        text: "Business analysis workshops with field experts and stakeholders defined the vision. 1:1 interviews with executive and operational staff in Asset Security, Road Safety, Physical Security and Maintenance showed what each area needed to see and act on."
+      - kicker: "Options"
+        title: "A starting point everyone agreed on."
+        text: "The start had the usual friction until Silstech and YPF agreed on where to begin. The software architect warned that some concepts could degrade the real-time system. What simplified the data model was one unified list of alerts and alarms, prioritized by criticality and linked to one or more areas of the company and to roles, so data flowed without hurting performance."
+      - kicker: "Validation"
+        title: "Tested under pressure."
+        text: "I validated the designs with users from YPF and from the fuel logistics companies that also use the platform, and tested dashboard layouts in high-pressure settings. Design decisions were agreed with Silstech’s PM, and a content strategy kept alerts and reports in clear, unambiguous language."
+      - kicker: "Outcome"
+        title: "Adopted in the field, measured by YPF."
+        text: "Drivers unlock the truck by scanning a QR code, and progressive training workshops supported the rollout: 90% of drivers within six months. YPF measured 15% fewer road incidents and 35% faster activation of its emergency protocol."
+  collab:
+    title: "Who I worked with and how we decided."
+    rows:
+      - k: "Silstech"
+        v: "The project manager and owner, the software architect and the electronics engineer at the core, with full-stack developers. I was the only designer."
+      - k: "YPF"
+        v: "Directors and executives, mainly the Security Operations Manager and the Head of Fleet Management."
+      - k: "How we decided"
+        v: "Design decisions were agreed with Silstech’s PM and validated with YPF. I didn’t make them alone."
+      - k: "Trade-offs"
+        v: "With the software architect, on which concepts the real-time system could sustain without degrading performance."
+      - k: "Handoff"
+        v: "An atomic UI kit for mobile and desktop, so development could build both consistently."
+  dashboards:
+    title: "Dashboards built to act on, not just to watch."
+    text: "The dashboards follow sensor telemetry, like a covered camera, an opened equipment cabinet, GPS jamming or a unit uncoupled without notice, so the operation can control each event and see how it trends. Every interaction is logged, who, what and when, as an audit trail."
+    items:
+      - title: "Telemetry trends"
+        text: "Cases per sensor event, by carrier and driver, with the monthly trend and a report one click away."
+      - title: "Fleet position"
+        text: "Vehicle status, driver data and speed alarms at a glance, designed to lower cognitive load so operators can step in at once."
+      - title: "Incident insights"
+        text: "Hundreds of incoming incidents in one list prioritized by criticality, with the detail of each one to turn it into an action."
+      - title: "Incident playback"
+        text: "Rebuilds an event by syncing cameras, GPS, speedometer and telemetry, so teams work from evidence instead of guesses."
+  measured:
+    title: "Where the numbers come from."
+    items:
+      - value: "−15%"
+        label: "Road incidents"
+        text: "A YPF corporate metric I didn’t measure myself. It compares daily, weekly and monthly road incidents across the fleet before and after rollout. Much of the drop comes from the sensors and the camera system; the platform is the layer that makes that data actionable."
+      - value: "+35%"
+        label: "Faster emergency protocol activation"
+        text: "The time until YPF’s internal protocol is activated after a road incident. Before, control found out only when the driver called. After, sensors and cameras report in real time."
+      - value: "90%"
+        label: "Driver adoption in six months"
+        text: "Drivers using the app by the time I left the project; the goal was 100%. Use was mandatory, since drivers scan a QR code to unlock the truck, and adoption was sustained with workshops and progressive training."
+      - value: "~3,500"
+        label: "Trucks on the platform"
+        text: "YPF’s fleet together with its strategic partners across the country."
   reflection: "Designing amid ambiguity and aligning stakeholder expectations was a real challenge. Leading workshops helped us find the best path with the information we had at each stage."
   next: "Add a continuously learning AI model that spots risk patterns earlier."
 
@@ -91,6 +153,8 @@ es:
   years: 2019–2021
   summary: Una plataforma nacional de logística y seguridad, diseñada desde cero para la principal energética de Argentina y sus transportistas.
   homeMetricLabel: de incidentes viales
+  homeTeam: "Con el PM y el arquitecto de software de Silstech, y los responsables de seguridad y flota de YPF"
+  homeMetricNote: "Métrica corporativa de YPF, antes y después del despliegue"
   highlight: 15% menos incidentes viales · respuesta a emergencias 35% más rápida
   role: Senior product designer en Silstech (cliente YPF)
   scope: Estrategia de producto · Torre de control · App de choferes · Gestión de incidentes
@@ -99,18 +163,18 @@ es:
   coverAlt: Portada del producto Silstech · YPF
   metrics:
     - { value: "−15%", label: de incidentes viales }
-    - { value: "+35%", label: de rapidez en la respuesta a emergencias }
-    - { value: "90%", label: de adopción entre trabajadores de campo en los primeros seis meses }
-  problem: Miles de camiones y sensores IoT en todo el país, operados por muchos transportistas con sus propias herramientas, y ninguna vista en vivo de viajes, incidentes y compliance.
+    - { value: "+35%", label: de rapidez en la activación del protocolo de emergencias de YPF }
+    - { value: "90%", label: de los choferes adoptó la app en seis meses }
+  problem: Unos 3.500 camiones y sus sensores IoT en todo el país, operados por muchos transportistas con sus propias herramientas, y ninguna vista en vivo de viajes, incidentes y compliance.
   did: Diseñé desde cero una plataforma nacional — un sistema de registro para la trazabilidad, gestión de incidentes con playback, telemetría de flota en tiempo real y una app para choferes centrada en la seguridad.
-  result: 15% menos incidentes viales, respuesta a emergencias 35% más rápida y 90% de adopción en el personal de campo en seis meses.
+  result: 15% menos incidentes viales, protocolo de emergencias activado 35% más rápido y 90% de los choferes usando la app en seis meses.
   story:
-    title: De la radio y el papel a un solo mapa en vivo.
+    title: De las llamadas a un solo mapa en vivo.
     chapters:
       - kicker: Problema
         title: Una operación nacional sin una vista única.
         text: El combustible se mueve por todo el país a través de muchos transportistas, cada uno con su forma de despachar, reportar y revisar camiones. YPF necesitaba ver cada viaje y cada incidente en el momento, no después.
-        data: → Miles de vehículos y sensores IoT en todo el país
+        data: → ~3.500 camiones y sus sensores IoT en todo el país
       - kicker: Decisión
         title: Empezar por el chofer y darle a la operación una sola fuente de verdad.
         text: En lugar de digitalizar cada formulario, diseñamos alrededor del viaje — una app pensada para la ruta alimenta un sistema de registro donde YPF y sus transportistas ven el mismo estado en vivo.
@@ -138,5 +202,63 @@ es:
         title: App móvil centrada en la seguridad
         text: Ingreso con QR, plan de viaje, reporte de incidentes, avisos de proximidad al cliente y descarga de combustible, pensada para choferes en la ruta. 90% de adopción en seis meses.
         screen: "[pantalla: flujo de viaje del chofer]"
+  process:
+    title: "Una plataforma, del problema al despliegue."
+    steps:
+      - kicker: "Problema"
+        title: "Cada transportista, a su manera."
+        text: "Unos 3.500 camiones, muchos transportistas y ninguna vista compartida de viajes, incidentes y compliance. La central se enteraba de un incidente vial recién cuando llamaba el chofer."
+      - kicker: "Research"
+        title: "Workshops y entrevistas en todo YPF."
+        text: "Workshops de análisis de negocio con expertos de campo y stakeholders definieron la visión. Entrevistas 1:1 con personal ejecutivo y operativo de Seguridad Patrimonial, Seguridad Vial, Seguridad Física y Mantenimiento mostraron qué necesitaba ver y resolver cada área."
+      - kicker: "Opciones"
+        title: "Un punto de partida en el que todos coincidieran."
+        text: "El comienzo tuvo la fricción lógica hasta que Silstech e YPF coincidieron en por dónde empezar. El arquitecto de software advirtió que algunos conceptos podían degradar el sistema en tiempo real. Lo que simplificó el modelo de datos fue una lista unificada de alertas y alarmas, priorizadas por criticidad y asociadas a una o más áreas de la empresa y a roles, para que los datos fluyeran sin afectar la performance."
+      - kicker: "Validación"
+        title: "Probado bajo presión."
+        text: "Validé los diseños con usuarios de YPF y de las empresas de logística de combustible que también usan la plataforma, y probé los layouts de los tableros en entornos de alta presión. Las decisiones de diseño se consensuaban con el PM de Silstech, y una estrategia de contenido mantuvo alertas y reportes en un lenguaje claro y sin ambigüedad."
+      - kicker: "Resultado"
+        title: "Adoptado en el campo, medido por YPF."
+        text: "Los choferes desbloquean el camión escaneando un QR, y workshops de capacitación progresiva acompañaron el despliegue: 90% de los choferes en seis meses. YPF midió 15% menos incidentes viales y una activación 35% más rápida de su protocolo de emergencias."
+  collab:
+    title: "Con quién trabajé y cómo decidimos."
+    rows:
+      - k: "Silstech"
+        v: "El project manager y dueño del proyecto, el arquitecto de software y el ingeniero electrónico como núcleo, con desarrolladores fullstack. Yo era el único diseñador."
+      - k: "YPF"
+        v: "Directores y ejecutivos, principalmente el Gerente de Operaciones de Seguridad y el Jefe de Gestión de Flota."
+      - k: "Cómo decidíamos"
+        v: "Las decisiones de diseño se consensuaban con el PM de Silstech y se validaban con YPF. No las tomaba solo."
+      - k: "Trade-offs"
+        v: "Con el arquitecto de software, sobre qué conceptos podía sostener el sistema en tiempo real sin degradar la performance."
+      - k: "Handoff"
+        v: "Un UI kit atómico para mobile y desktop, para que desarrollo construyera los dos de forma consistente."
+  dashboards:
+    title: "Tableros para actuar, no solo para mirar."
+    text: "Los tableros siguen la telemetría de los sensores, como el ocultamiento del visor de cámara, la apertura del gabinete del equipo, la inhibición de señal GPS o el desenganche de la unidad sin aviso, para controlar cada evento y ver su tendencia. Cada interacción queda registrada, quién, qué y cuándo, como pista de auditoría."
+    items:
+      - title: "Tendencias de telemetría"
+        text: "Casos por evento de sensor, por empresa y por chofer, con la tendencia mensual y el informe a un clic."
+      - title: "Posición de la flota"
+        text: "Estado de los vehículos, datos del chofer y alarmas de velocidad de un vistazo, pensado para bajar la carga cognitiva y poder intervenir de inmediato."
+      - title: "Detalle de incidentes"
+        text: "Cientos de incidentes entrantes en una lista priorizada por criticidad, con el detalle de cada uno para convertirlo en una acción."
+      - title: "Playback de incidentes"
+        text: "Reconstruye un evento sincronizando cámaras, GPS, velocímetro y telemetría, para trabajar con evidencia y no con suposiciones."
+  measured:
+    title: "De dónde salen los números."
+    items:
+      - value: "−15%"
+        label: "De incidentes viales"
+        text: "Una métrica corporativa de YPF que no medí yo. Compara los incidentes viales diarios, semanales y mensuales de la flota antes y después del despliegue. Gran parte de la baja se explica por los sensores y el circuito de cámaras; la plataforma es la capa que vuelve accionables esos datos."
+      - value: "+35%"
+        label: "De rapidez en la activación del protocolo de emergencias"
+        text: "El tiempo hasta activar el protocolo interno de YPF ante un incidente vial. Antes, la central se enteraba solo cuando llamaba el chofer. Después, los sensores y las cámaras reportan en tiempo real."
+      - value: "90%"
+        label: "De adopción entre los choferes en seis meses"
+        text: "Choferes que usaban la app hasta que dejé el proyecto; el objetivo era el 100%. El uso era obligatorio, porque hay que escanear un QR para desbloquear el camión, y la adopción se sostuvo con workshops y capacitación progresiva."
+      - value: "~3.500"
+        label: "Camiones en la plataforma"
+        text: "La flota de YPF junto con sus socios estratégicos en todo el país."
   reflection: "Diseñar en la ambigüedad y alinear las expectativas de los stakeholders fue un gran desafío. Liderar workshops nos permitió encontrar el mejor camino con la información disponible en cada momento."
   next: "integrar un modelo de IA de aprendizaje continuo que detecte patrones de riesgo con más anticipación."

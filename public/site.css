@@ -462,6 +462,16 @@ html.lb-open { overflow: hidden; }
 .more-h { font-size: var(--s-3); margin: 0; letter-spacing: -.02em; }
 #more .archive { margin-top: 24px; }
 @media (max-width: 760px) { .bld { grid-template-columns: 1fr; } }
+/* Card: who the work was done with, and who measured the metric */
+.case p.case-team { margin: -6px 0 18px; font-size: .9rem; color: var(--ink); }
+.metric-src { flex-basis: 100%; font-family: var(--f-mono); font-size: .72rem; line-height: 1.4; color: var(--ink-2); }
+/* AI in practice: one product card next to how the assistant behaves */
+.bld.ai { align-items: start; }
+.ai-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.ai-list li { border-top: 1px solid var(--line); padding-top: 14px; }
+.ai-list li:first-child { border-top-color: var(--ink); }
+.ai-list h3 { margin: 0; font-size: var(--s-2); font-weight: 600; letter-spacing: -.01em; display: flex; align-items: center; gap: 10px; }
+.ai-list p { margin: 8px 0 0; color: var(--ink-2); font-size: .95rem; text-wrap: pretty; }
 
 /* ── Project page ── */
 .p-hero { min-height: auto; padding-bottom: clamp(32px, 5vw, 64px); }
@@ -547,3 +557,40 @@ html.lb-open { overflow: hidden; }
 /* Project cover shown whole (coverFit: full): keeps the column width, height follows the image. */
 .c-mat.mat-full.has-img { aspect-ratio: auto; }
 .mat-full.has-img > img { position: static; height: auto; object-fit: contain; }
+
+/* ── Case deep dive: process, team and decisions, how we measured it ── */
+.c-proc { list-style: none; margin: clamp(32px, 5vw, 56px) 0 0; padding: 0; counter-reset: none; }
+.c-proc li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); column-gap: var(--gutter); padding: 20px 0; border-top: 1px solid var(--line); }
+.c-proc li:first-child { border-top-color: var(--ink); }
+.c-proc .label { display: flex; gap: 10px; align-items: baseline; }
+.c-proc-n { color: var(--accent); font-variant-numeric: tabular-nums; }
+.c-proc h3 { margin: 0 0 8px; font-size: var(--s-2); font-weight: 600; letter-spacing: -.01em; line-height: 1.25; text-wrap: balance; }
+.c-proc p { margin: 0; color: var(--ink-2); text-wrap: pretty; max-width: 64ch; }
+.c-team dd { font-size: 1.05rem; line-height: 1.5; }
+.c-meas { list-style: none; margin: clamp(32px, 5vw, 56px) 0 0; padding: 0; }
+.c-meas li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); column-gap: var(--gutter); padding: 20px 0; border-top: 1px solid var(--line); }
+.c-meas li:first-child { border-top-color: var(--ink); }
+.c-meas b { font-size: var(--s-3); font-weight: 700; letter-spacing: -.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+.c-meas h3 { margin: 0 0 8px; font-size: var(--s-2); font-weight: 600; letter-spacing: -.01em; line-height: 1.25; }
+.c-meas p { margin: 0; color: var(--ink-2); text-wrap: pretty; max-width: 64ch; }
+@media (max-width: 760px) { .c-proc li, .c-meas li { grid-template-columns: 1fr; row-gap: 10px; } }
+
+/* ── At a glance: one row per initiative, when a case covers several independent ones ── */
+.c-inits { width: 100%; border-collapse: collapse; margin-top: clamp(40px, 6vw, 72px); table-layout: fixed; }
+.c-inits thead th { text-align: left; font-weight: 500; padding: 0 var(--gutter) 12px 0; border-bottom: 1px solid var(--ink); }
+.c-inits thead th:first-child { width: 19%; }
+.c-inits tbody th, .c-inits td { text-align: left; vertical-align: top; padding: 18px var(--gutter) 18px 0; border-bottom: 1px solid var(--line); }
+.c-inits tbody th { font-size: var(--s-2); font-weight: 600; letter-spacing: -.01em; line-height: 1.25; text-wrap: balance; }
+.c-inits td { color: var(--ink-2); font-size: .95rem; line-height: 1.5; text-wrap: pretty; }
+.c-inits td:last-child { color: var(--ink); }
+.c-inits th:last-child, .c-inits td:last-child { padding-right: 0; }
+.c-in-k { display: none; }
+.c-mtag { display: block; font-style: normal; color: var(--accent); margin-top: 2px; }
+@media (max-width: 900px) {
+  .c-inits thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .c-inits, .c-inits tbody, .c-inits tr, .c-inits th, .c-inits td { display: block; width: auto; }
+  .c-inits tr { padding: 18px 0 6px; border-top: 1px solid var(--line); }
+  .c-inits tr:first-child { border-top-color: var(--ink); }
+  .c-inits tbody th, .c-inits td { padding: 0 0 12px; border: 0; }
+  .c-in-k { display: block; margin-bottom: 4px; }
+}

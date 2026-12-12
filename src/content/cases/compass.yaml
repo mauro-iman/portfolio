@@ -24,42 +24,59 @@ screens:
 en:
   sector: PropTech
   years: 2024–2025
-  summary: "Design at the scale of a $17B company built on acquisitions: compliance operations, CRM research and an existing design system extended to absorb new brands."
+  summary: "Four independent initiatives: a contract renewal workflow, a self-service compliance tool, CRM research and an existing design system extended for new brands."
   homeMetricLabel: saved per year
-  highlight: "$400k saved per year · 2× faster brand integrations"
+  homeTeam: "With product managers, designers, engineers and Compass operations teams"
+  homeMetricNote: "Estimated by the PM: renewals went from 1–2 months to under a week"
+  highlight: "$400k saved per year · 4.8/5 UX satisfaction"
   role: Senior product designer (lead individual contributor)
   scope: Contract renewals · Compliance tools · CRM research · Design system
-  team: Transaction Operations, Brokers of Record, product and engineering
-  timeline: Early 2024 – Late 2025
+  team: Product managers, product designers, engineering, Transaction Coordinators and Compass staff
+  timeline: May 2024 – September 2025
   coverAlt: Compass product cover
   metrics:
-    - { value: "$400k", label: annual savings from the contract renewal workflow }
-    - { value: "4.8/5", label: UX satisfaction for the compliance checklist tool }
-    - { value: "2×", label: faster brand integrations with the multi-brand system }
-  problem: Every acquisition, from Christie’s to @properties, added a brand the design system wasn’t built to carry, while contract and compliance workflows were full of bottlenecks and unnecessary steps, and routine changes waited on engineering.
-  did: Streamlined contract renewals, researched how administrative staff act on behalf of agents in the CRM, rebuilt the compliance checklist tool as self-service and extended the existing design system to support every brand.
-  result: "$400k saved a year by shortening the renewal window, routine compliance updates with no engineering involved, and new brands integrated twice as fast."
+    - { value: "$400k", label: "annual savings from the contract renewal workflow", tag: "ICA renewals" }
+    - { value: "4.8/5", label: "UX satisfaction in scenario-based usability tests", tag: "Checklist Admin Tool v2" }
+    - { value: "100%", label: "of checklist maintenance without engineering", tag: "Checklist Admin Tool v2" }
+  # One row per initiative in At a glance; it replaces problem / did / result for this case.
+  initiatives:
+    - name: "ICA renewals workflow redesign"
+      problem: "Renewing an agent’s contract took one to two months and three sign-offs, leaving room to renegotiate terms."
+      did: "Redesigned the workflow with Transaction Operations: removed a redundant step, cut sign-offs to one and enabled concurrent renewals."
+      result: "Renewals in under a week, an estimated $400k saved a year."
+    - name: "CRM “On behalf of” research"
+      problem: "Product needed to know who sends email on behalf of agents in the CRM, and what they need to do it."
+      did: "Research with 14 agents, administrative, marketing and operations staff: recorded behavior analysis and flow mapping."
+      result: "Admins, not agents, are the main users, and three months of email history wasn’t enough. A multichannel inbox went on the roadmap."
+    - name: "Checklist Admin Tool v2"
+      problem: "Hardcoded logic: every routine change to a compliance checklist became an engineering ticket."
+      did: "Rebuilt it as self-service, with dynamic filters, bulk editing and an item editor, iterating with the PM until the third version aligned us."
+      result: "4.8/5 in scenario-based usability tests, and checklists maintained with no engineering involved."
+    - name: "Multi-brand design system"
+      problem: "Each acquisition brought a brand the existing design system wasn’t built to carry."
+      did: "Extended it with Figma tokens, variables and modes, and drove adoption with Design System Office Hours and Slack guidance."
+      result: "Any design re-skins for a new brand in a few clicks, with fewer inconsistencies and a simpler handoff."
   story:
-    title: From scattered to aligned.
+    title: "From one brand to many."
     chapters:
-      - kicker: Problem
-        title: The operation grew faster than its foundations.
-        text: Christie’s, @properties and Washington Fine Properties each brought more agents, more transactions and a new brand. The infrastructure behind them wasn’t built for that scale, so every acquisition added friction.
-        data: → A $17B company built on acquisitions
-      - kicker: Decision
-        title: Fix the shared foundations, not every screen.
-        text: Instead of patching product by product, I worked on what every brand and every transaction runs on, so growth would stop costing more effort.
-        data: → Four initiatives on the same foundations
-      - kicker: Result
-        title: Growth stopped creating friction.
-        text: New brands plug into the system, renewals close on time and compliance teams work without waiting on engineering.
-        data: → $400k saved per year · 100% of routine compliance updates without engineering
+      - kicker: "Problem"
+        title: "Every acquisition brought a brand the system couldn’t carry."
+        text: "Christie’s, @properties and Washington Fine Properties each joined with their own brand. The existing design system was built for one, so supporting another meant editing components by hand, design by design."
+        data: "→ Several brands on one platform"
+      - kicker: "Decision"
+        title: "Extend the system, don’t rebuild it."
+        text: "Instead of a new design system or custom UI for each acquisition, I extended the existing one with tokens, variables and modes in Figma, so a brand became a setting rather than a redesign."
+        data: "→ Tokens, variables and modes"
+      - kicker: "Result"
+        title: "A new brand in a few clicks."
+        text: "Designers re-skin any design for another brand in a few clicks. Multi-brand initiatives moved faster, deliverables stopped drifting apart and handoff to engineering got simpler."
+        data: "→ One design system for every brand"
   work:
-    title: Four initiatives, one direction.
+    title: "Four initiatives, four different problems."
     items:
       - mini: q
         title: ICA renewals workflow redesign
-        text: Redesigned the ICA contract renewal workflow for Transaction Operations to cut friction, bottlenecks and unnecessary steps, and enabled concurrent renewals. The shorter renewal window prevents renegotiated terms and saves $400k a year.
+        text: Redesigned the ICA contract renewal workflow for Transaction Operations to remove friction, bottlenecks and unnecessary steps. Sign-offs went from three departments (HR, Legal and Finance) to one, and renewals can now run concurrently. Renewals went from one or two months to under a week, an estimated $400k a year in savings.
         screen: ""
       - mini: notes
         title: CRM “On behalf of” research
@@ -67,12 +84,62 @@ en:
         screen: ""
       - mini: q
         title: Checklist Admin Tool v2
-        text: Rebuilt a legacy tool with hardcoded logic as self-service for Brokers of Record, with dynamic filters, bulk editing and a full checklist item editor. Scenario-based usability tests scored UX satisfaction at 4.8/5.
+        text: Rebuilt a legacy tool with hardcoded logic as self-service for Transaction Coordinators, Compass staff and Brokers of Record, with dynamic filters, bulk editing and a full checklist item editor. Scenario-based usability tests scored UX satisfaction at 4.8/5.
         screen: "[screen: checklist item editor]"
       - mini: sys
         title: Multi-brand design system
-        text: Extended Compass’s existing design system with Figma variables and tokens, so a new brand re-skins the product with no manual rework instead of rebuilding it. Brand integrations became twice as fast.
+        text: Extended Compass’s existing design system with Figma variables and tokens, so designers could re-skin any design for a new brand in a few clicks instead of editing components by hand. It sped up multi-brand initiatives, removed inconsistencies between deliverables and simplified handoff to engineering.
         screen: "[image: system components]"
+  process:
+    title: "Checklist Admin Tool v2, from problem to outcome."
+    steps:
+      - kicker: "Problem"
+        title: "A tool only engineering could change."
+        text: "Transaction Coordinators and Compass staff, along with a smaller group of Brokers of Record, manage the compliance checklists every transaction has to pass. The legacy tool had its logic hardcoded, so every routine change, from a new document to a new rule, turned into an engineering ticket."
+      - kicker: "Research"
+        title: "Start from what the PM and the users needed."
+        text: "I reviewed the PRD with the PM, agreed on expectations and timelines with stakeholders, and mapped what Transaction Coordinators and Compass staff, the tool’s main users, needed to change on their own, without waiting on engineering."
+      - kicker: "Options"
+        title: "Two directions that missed, one that landed."
+        text: "My first two iterations didn’t meet the PM’s expectations: they didn’t scale and read more like a settings screen than an admin tool for checklists. I refined them with the PM’s feedback until the third iteration aligned us: an index with dynamic filters, bulk editing and a full checklist item editor."
+      - kicker: "Validation"
+        title: "Scenario-based tests with real users."
+        text: "Usability sessions with real users, recruited through User Interviews and synthesized in Dovetail. After each task, participants rated from 1 to 5 how easy it was and how intuitive it felt."
+      - kicker: "Outcome"
+        title: "Self-service compliance."
+        text: "A 4.8/5 average across every task, and the teams maintain their checklists with no engineering involved. I presented the results and their impact to the Head of Product."
+  collab:
+    title: "Who I worked with and how we decided."
+    rows:
+      - k: "Product team"
+        v: "A different PM for each initiative, other product designers and engineers across teams."
+      - k: "Reviews"
+        v: "The Director and the VP of Product Design reviewed the work. The Head of Product saw it in the final executive presentation."
+      - k: "Inside Compass"
+        v: "Transaction Coordinators, Transaction Operations, Brokers of Record and other Compass staff, the people who run renewals and compliance."
+      - k: "Research"
+        v: "Agents, administrative staff at the agencies, marketing and communications specialists, and operations people."
+      - k: "How we decided"
+        v: "I reviewed PRDs with each initiative’s PM and agreed on expectations and timelines, validated the direction with early prototypes, and handed engineering specs with the detailed logic."
+      - k: "Design system"
+        v: "Adoption through Design System Office Hours and guidance on Slack."
+      - k: "Setup"
+        v: "Remote from Argentina, with a US team working from the office."
+  measured:
+    title: "Where the numbers come from."
+    items:
+      - value: "$400k"
+        label: "Saved per year on ICA renewals"
+        text: "Calculated by the PM from the operating cost of renewing an agent’s contract. Renewals went from one or two months to a week at most, and from three sign-offs (HR, Legal and Finance) to one. A shorter window leaves less room to renegotiate terms and involves fewer teams."
+      - value: "4.8/5"
+        label: "UX satisfaction, Checklist Admin Tool v2"
+        text: "After each task in the validation sessions, participants rated from 1 to 5 how easy the task was and how intuitive the experience felt. I put every score in one matrix and averaged them into an overall result."
+      - value: "100%"
+        label: "Checklist maintenance without engineering"
+        text: "A fact rather than a measurement: after the redesign the tool covered everything staff needed to maintain and manage checklists, so engineering was no longer involved."
+      - value: "14"
+        label: "Participants in the CRM research"
+        text: "Picked at random from the teams at agencies working with Compass (agents, administrative staff, marketing and operations) to find which roles send email on behalf of others."
   reflection: "Redesigning one specific workflow, like ICA contract renewals, can have a big impact on company costs. And extending the existing design system with brand tokens made it possible to onboard new brands under a single system."
   next: "Measure design system adoption by brand and team, so its value shows up in numbers, not only in faster integrations."
   demo:
@@ -97,42 +164,59 @@ en:
 es:
   sector: PropTech
   years: 2024–2025
-  summary: "Diseño a la escala de una empresa de USD 17B que crece por adquisiciones: operaciones de compliance, research de CRM y un design system existente extendido para absorber marcas nuevas."
+  summary: "Cuatro iniciativas independientes: un flujo de renovación de contratos, una herramienta de compliance en autoservicio, un research de CRM y un design system existente extendido para marcas nuevas."
   homeMetricLabel: de ahorro por año
-  highlight: "USD 400k de ahorro anual · integración de marcas 2× más rápida"
+  homeTeam: "Con product managers, diseñadores, ingenieros y los equipos de operaciones de Compass"
+  homeMetricNote: "Estimado por el PM: las renovaciones pasaron de 1–2 meses a menos de una semana"
+  highlight: "USD 400k de ahorro anual · satisfacción UX de 4.8/5"
   role: Senior product designer (lead individual contributor)
   scope: Renovación de contratos · Herramientas de compliance · Research de CRM · Design system
-  team: Transaction Operations, Brokers of Record, producto e ingeniería
-  timeline: Principios de 2024 – fines de 2025
+  team: Product managers, product designers, ingeniería, Transaction Coordinators y staff de Compass
+  timeline: Mayo de 2024 – septiembre de 2025
   coverAlt: Portada del producto Compass
   metrics:
-    - { value: "$400k", label: de ahorro anual con el flujo de renovación de contratos }
-    - { value: "4.8/5", label: de satisfacción UX con la herramienta de checklists de compliance }
-    - { value: "2×", label: más rápida la integración de marcas con el sistema multimarca }
-  problem: Cada adquisición, de Christie’s a @properties, sumaba una marca que el design system no estaba preparado para soportar, mientras los flujos de contratos y compliance tenían cuellos de botella y pasos innecesarios, y los cambios de rutina dependían de ingeniería.
-  did: Simplifiqué la renovación de contratos, investigué cómo el personal administrativo actúa en nombre de los agentes dentro del CRM, convertí la herramienta de checklists de compliance en autoservicio y extendí el design system existente para que soporte todas las marcas.
-  result: "USD 400k de ahorro por año al acortar la ventana de renovación, cambios de compliance de rutina sin pasar por ingeniería y marcas nuevas integradas el doble de rápido."
+    - { value: "$400k", label: "de ahorro anual con el flujo de renovación de contratos", tag: "Renovaciones ICA" }
+    - { value: "4.8/5", label: "de satisfacción UX en tests de usabilidad por escenarios", tag: "Checklist Admin Tool v2" }
+    - { value: "100%", label: "del mantenimiento de checklists sin ingeniería", tag: "Checklist Admin Tool v2" }
+  # One row per initiative in At a glance; it replaces problem / did / result for this case.
+  initiatives:
+    - name: "ICA renewals workflow redesign"
+      problem: "Renovar el contrato de un agente llevaba uno o dos meses y tres firmas, y dejaba margen para renegociar condiciones."
+      did: "Rediseñé el flujo con Transaction Operations: eliminé un paso redundante, pasé a una sola firma y habilité renovaciones en paralelo."
+      result: "Renovaciones en menos de una semana, con un ahorro estimado de USD 400k por año."
+    - name: "Research de CRM “On behalf of”"
+      problem: "Producto necesitaba saber quién envía emails en nombre de los agentes dentro del CRM y qué necesita para hacerlo."
+      did: "Research con 14 agentes, staff administrativo, de marketing y de operaciones: análisis de comportamiento grabado y mapeo de flujos."
+      result: "Los administrativos, no los agentes, son los usuarios principales, y tres meses de historial de emails no alcanzaban. Una bandeja multicanal entró al roadmap."
+    - name: "Checklist Admin Tool v2"
+      problem: "Lógica hardcodeada: cada cambio de rutina en un checklist de compliance terminaba en un ticket para ingeniería."
+      did: "La reconstruí como autoservicio, con filtros dinámicos, edición masiva y un editor de ítems, iterando con el PM hasta que la tercera versión nos alineó."
+      result: "4.8/5 en tests de usabilidad por escenarios, y checklists mantenidos sin pasar por ingeniería."
+    - name: "Design system multimarca"
+      problem: "Cada adquisición traía una marca que el design system existente no estaba preparado para soportar."
+      did: "Lo extendí con tokens, variables y modos en Figma, y acompañé la adopción con Design System Office Hours y guía por Slack."
+      result: "Cualquier diseño se adapta a una marca nueva en unos clics, con menos inconsistencias y un handoff más simple."
   story:
-    title: Del caos al orden.
+    title: "De una marca a muchas."
     chapters:
-      - kicker: Problema
-        title: La operación creció más rápido que sus bases.
-        text: Christie’s, @properties y Washington Fine Properties trajeron más agentes, más operaciones y una marca nueva. La infraestructura detrás no estaba pensada para esa escala, así que cada adquisición sumaba fricción.
-        data: → Una empresa de USD 17B construida a base de adquisiciones
-      - kicker: Decisión
-        title: Arreglar las bases compartidas, no cada pantalla.
-        text: En lugar de emparchar producto por producto, trabajé sobre lo que usan todas las marcas y todas las operaciones, para que crecer dejara de costar más esfuerzo.
-        data: → Cuatro iniciativas sobre las mismas bases
-      - kicker: Resultado
-        title: Crecer dejó de generar fricción.
-        text: Las marcas nuevas se suman al sistema, las renovaciones se cierran a tiempo y los equipos de compliance trabajan sin esperar a ingeniería.
-        data: → USD 400k de ahorro por año · 100% de los cambios de compliance de rutina sin ingeniería
+      - kicker: "Problema"
+        title: "Cada adquisición traía una marca que el sistema no podía soportar."
+        text: "Christie’s, @properties y Washington Fine Properties se sumaron con su propia marca. El design system existente estaba pensado para una sola, así que soportar otra implicaba editar componentes a mano, diseño por diseño."
+        data: "→ Varias marcas en una sola plataforma"
+      - kicker: "Decisión"
+        title: "Extender el sistema, no reconstruirlo."
+        text: "En lugar de un design system nuevo o UI a medida para cada adquisición, extendí el existente con tokens, variables y modos en Figma, para que una marca fuera una configuración y no un rediseño."
+        data: "→ Tokens, variables y modos"
+      - kicker: "Resultado"
+        title: "Una marca nueva en unos clics."
+        text: "Los diseñadores adaptan cualquier diseño a otra marca en unos clics. Las iniciativas multimarca avanzaron más rápido, los entregables dejaron de divergir y el handoff a ingeniería se simplificó."
+        data: "→ Un design system para todas las marcas"
   work:
-    title: Cuatro iniciativas, una dirección.
+    title: "Cuatro iniciativas, cuatro problemas distintos."
     items:
       - mini: q
         title: ICA renewals workflow redesign
-        text: Rediseñé el flujo de renovación de contratos ICA para Transaction Operations para reducir fricción, cuellos de botella y pasos innecesarios, y habilité renovaciones en paralelo. La ventana de renovación más corta evita renegociar términos y ahorra USD 400k por año.
+        text: Rediseñé el flujo de renovación de contratos ICA para Transaction Operations para reducir fricción, cuellos de botella y pasos innecesarios. Las firmas pasaron de tres áreas (HR, Legal y Finance) a una, y las renovaciones ahora pueden correr en paralelo. La renovación pasó de uno o dos meses a menos de una semana, con un ahorro estimado de USD 400k por año.
         screen: ""
       - mini: notes
         title: Research de CRM “On behalf of”
@@ -140,12 +224,62 @@ es:
         screen: ""
       - mini: q
         title: Checklist Admin Tool v2
-        text: Reconstruí como autoservicio una herramienta heredada con lógica hardcodeada para los Brokers of Record, con filtros dinámicos, edición masiva y un editor completo de ítems. En tests de usabilidad por escenarios logró una satisfacción UX de 4.8/5.
+        text: Reconstruí como autoservicio una herramienta heredada con lógica hardcodeada para Transaction Coordinators, staff de Compass y Brokers of Record, con filtros dinámicos, edición masiva y un editor completo de ítems. En tests de usabilidad por escenarios logró una satisfacción UX de 4.8/5.
         screen: "[pantalla: editor de ítems del checklist]"
       - mini: sys
         title: Design system multimarca
-        text: Extendí el design system existente de Compass con variables y tokens en Figma, para que una marca nueva cambie la piel del producto sin retrabajo manual en lugar de reconstruirlo. Las integraciones de marca pasaron a ser el doble de rápidas.
+        text: Extendí el design system existente de Compass con variables y tokens en Figma, para que cualquier diseño se adapte a una marca nueva en unos clics en lugar de editar componentes a mano. Aceleró las iniciativas multimarca, eliminó inconsistencias entre entregables y simplificó el handoff a ingeniería.
         screen: "[imagen: componentes del sistema]"
+  process:
+    title: "Checklist Admin Tool v2, del problema al resultado."
+    steps:
+      - kicker: "Problema"
+        title: "Una herramienta que solo ingeniería podía cambiar."
+        text: "Los Transaction Coordinators y el staff de Compass, junto con un grupo más chico de Brokers of Record, gestionan los checklists de compliance que tiene que pasar cada operación. La herramienta heredada tenía la lógica hardcodeada, así que cada cambio de rutina, de un documento nuevo a una regla nueva, terminaba en un ticket para ingeniería."
+      - kicker: "Research"
+        title: "Partir de lo que necesitaban el PM y los usuarios."
+        text: "Revisé el PRD con el PM, acordé expectativas y plazos con los stakeholders y mapeé qué necesitaban cambiar por su cuenta los Transaction Coordinators y el staff de Compass, los principales usuarios de la herramienta, sin esperar a ingeniería."
+      - kicker: "Opciones"
+        title: "Dos direcciones que no funcionaron y una que sí."
+        text: "Mis dos primeras iteraciones no cumplían las expectativas del PM: no escalaban y parecían más una pantalla de configuración que una herramienta de administración de checklists. Las refiné con el feedback del PM hasta que la tercera iteración nos alineó: un índice con filtros dinámicos, edición masiva y un editor completo de ítems."
+      - kicker: "Validación"
+        title: "Tests por escenarios con usuarios reales."
+        text: "Sesiones de usabilidad con usuarios reales, reclutados en User Interviews y sintetizadas en Dovetail. Después de cada tarea, cada participante puntuaba de 1 a 5 qué tan fácil le había resultado y qué tan intuitiva le pareció la experiencia."
+      - kicker: "Resultado"
+        title: "Compliance en autoservicio."
+        text: "Un promedio de 4.8/5 en todas las tareas, y los equipos mantienen sus checklists sin pasar por ingeniería. Presenté los resultados y su impacto al Head of Product."
+  collab:
+    title: "Con quién trabajé y cómo decidimos."
+    rows:
+      - k: "Equipo de producto"
+        v: "Un PM distinto en cada iniciativa, otros product designers e ingenieros de distintos equipos."
+      - k: "Revisiones"
+        v: "La Directora y la VP de Product Design revisaban el trabajo. El Head of Product lo veía en la presentación ejecutiva final."
+      - k: "Dentro de Compass"
+        v: "Transaction Coordinators, Transaction Operations, Brokers of Record y otros equipos de Compass, quienes gestionan renovaciones y compliance."
+      - k: "Research"
+        v: "Agentes, staff administrativo de las agencias, especialistas en marketing y comunicación, y gente de operaciones."
+      - k: "Cómo decidíamos"
+        v: "Revisaba los PRDs con el PM de cada iniciativa y acordaba expectativas y plazos, validaba la dirección con prototipos tempranos y le entregaba a ingeniería specs con la lógica detallada."
+      - k: "Design system"
+        v: "Adopción con Design System Office Hours y guía por Slack."
+      - k: "Modalidad"
+        v: "Remoto desde Argentina, con un equipo de EE. UU. que trabajaba en la oficina."
+  measured:
+    title: "De dónde salen los números."
+    items:
+      - value: "$400k"
+        label: "De ahorro por año en las renovaciones ICA"
+        text: "Lo calculó el PM a partir del costo operativo de renovar el contrato de un agente. La renovación pasó de uno o dos meses a una semana como máximo, y de tres firmas (HR, Legal y Finance) a una. Una ventana más corta deja menos margen para renegociar condiciones e involucra menos áreas."
+      - value: "4.8/5"
+        label: "De satisfacción UX, Checklist Admin Tool v2"
+        text: "Después de cada tarea de las sesiones de validación, cada participante puntuaba de 1 a 5 qué tan fácil fue la tarea y qué tan intuitiva le resultó la experiencia. Junté todos los puntajes en una matriz y saqué un promedio global."
+      - value: "100%"
+        label: "Del mantenimiento de checklists sin ingeniería"
+        text: "Es un hecho, no una medición: después del rediseño, la herramienta cubría todo lo que el staff necesitaba para mantener y gestionar los checklists, y ingeniería dejó de intervenir."
+      - value: "14"
+        label: "Participantes en el research de CRM"
+        text: "Elegidos al azar entre los equipos de las agencias que trabajan con Compass (agentes, staff administrativo, marketing y operaciones), para identificar qué roles envían emails en nombre de otros."
   reflection: "Rediseñar un workflow puntual, como la renovación de contratos ICA, puede tener un gran impacto en los costos de la empresa. Y extender el design system existente con tokens de marca permitió incorporar marcas nuevas bajo un mismo sistema."
   next: "medir la adopción del design system por marca y por equipo, para que su valor se vea en números y no solo en integraciones más rápidas."
   demo:
