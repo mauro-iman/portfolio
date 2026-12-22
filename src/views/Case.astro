@@ -16,7 +16,7 @@ const minis = {
   sys: '<i></i><i></i><i></i><i></i><b></b><u></u><s></s>'
 };
 ---
-<Base lang={lang} D={D} titleKey="c.doc" path={`work/${c.slug}/`} asm pageScripts={['case.js', 'gallery.js']}>
+<Base lang={lang} D={D} titleKey="c.doc" descKey={`case.${c.slug}.s`} og={c.slug} path={`work/${c.slug}/`} asm pageScripts={['case.js', 'gallery.js']}>
   <section class="c-hero" id="case-top" aria-labelledby="c-h1">
     <canvas class="fieldcv" id="fCase" aria-hidden="true"></canvas>
     <canvas class="c-asm" id="fAsm" aria-hidden="true"></canvas>
