@@ -198,7 +198,7 @@ Both themes are first-class; neither is a filter over the other.
 - **Browser chrome:** `<meta name="theme-color">` with one value per scheme (`#EDEFEE` / `#0B0F0D`).
 - **Work images:** screenshots keep their own colors in both themes, on a `--panel` mat with a `--line` border; no inverting. Logos and diagrams that need it get a dark variant.
 - **Transition:** switching crossfades colors for ~200 ms; instant under reduced motion.
-- **Open Graph image:** one version only (light), since social previews do not know the viewer's theme.
+- **Open Graph image:** one version only (light), since social previews do not know the viewer's theme. 1200 × 630, wordmark top left, text at the bottom left; the home and the CV show a still field, a work page its cover on the right half. Made by `python scripts/og.py`; run it again after changing a title, sector, highlight or cover.
 
 ## Typography — voice "Producto"
 

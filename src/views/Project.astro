@@ -17,7 +17,7 @@ const hasGallery = (p.screens?.length || p.phones?.length) > 0;
 const secShots = p.sectionScreens || {};
 const needsLb = hasGallery || (p.videos?.length || 0) > 1 || Object.keys(secShots).length > 0;
 ---
-<Base lang={lang} D={D} titleKey="c.doc" path={`work/${p.slug}/`} pageScripts={needsLb ? ['gallery.js'] : []}>
+<Base lang={lang} D={D} titleKey="c.doc" descKey={`proj.${p.slug}.s`} og={p.slug} path={`work/${p.slug}/`} pageScripts={needsLb ? ['gallery.js'] : []}>
   <section class="c-hero p-hero" id="case-top" aria-labelledby="c-h1">
     <div class="wrap c-hero-in">
       <a class="c-back" href={url(lang, p.group === 'building' ? '#building' : '#more')} data-l={p.group === 'building' ? '#building' : '#more'}><span aria-hidden="true">←</span><span data-i="c.back">{t('c.back')}</span></a>

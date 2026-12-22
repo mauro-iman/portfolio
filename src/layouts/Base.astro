@@ -5,7 +5,7 @@ import { site, url, BASE, translator, cases, building } from '../lib/content.js'
 import { getImage } from 'astro:assets';
 import portraitSrc from '../assets/about/mauro.webp';
 
-const { lang, D, path = '', titleKey, home = false, asm = false, pageScripts = [] } = Astro.props;
+const { lang, D, path = '', titleKey, descKey = 'doc.desc', og = 'home', home = false, asm = false, pageScripts = [] } = Astro.props;
 const t = translator(D, lang);
 const other = lang === 'en' ? 'es' : 'en';
 const sec = h => home ? h : url(lang, h);           /* nav target for a home section */
@@ -15,6 +15,8 @@ const alt = new URL(url(other, path), Astro.site).href;
 /* small portrait for the last step of the 60 s overlay (1x and 2x) */
 const [p1, p2] = await Promise.all([160, 320].map(width => getImage({ src: portraitSrc, width, format: 'webp' })));
 const portrait = { src: p1.src, src2: p2.src, w: p1.attributes.width, h: p1.attributes.height };
+/* share image, made by scripts/og.py: public/og/<lang>/<og>.jpg */
+const ogImage = new URL(`${BASE}og/${lang}/${og}.jpg`, Astro.site).href;
 const cfg = { lang, base: BASE, portrait, path, D, email: site.email, cases: cases.map(c => ({ slug: c.slug, title: c.title })), building: building.map(p => p.title) };
 const json = JSON.stringify(cfg).replace(/</g, '\\u003c');
 ---
@@ -26,15 +28,23 @@ const json = JSON.stringify(cfg).replace(/</g, '\\u003c');
 <meta name="theme-color" content="#EDEFEE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0F0D" media="(prefers-color-scheme: dark)">
 <title data-i={titleKey}>{t(titleKey)}</title>
-<meta name="description" content={t('doc.desc')}>
+<meta name="description" content={t(descKey)}>
 <link rel="canonical" href={canonical}>
 <link rel="alternate" hreflang={lang} href={canonical}>
 <link rel="alternate" hreflang={other} href={alt}>
 <link rel="alternate" hreflang="x-default" href={new URL(url('en', path), Astro.site).href}>
 <meta property="og:title" content={t(titleKey)}>
-<meta property="og:description" content={t('doc.desc')}>
+<meta property="og:description" content={t(descKey)}>
 <meta property="og:type" content="website">
 <meta property="og:url" content={canonical}>
+<meta property="og:site_name" content="Mauro Imán">
+<meta property="og:locale" content={lang === 'es' ? 'es_AR' : 'en_US'}>
+<meta property="og:image" content={ogImage}>
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content={t(titleKey)}>
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href={`${BASE}favicon.svg`} type="image/svg+xml">
 <script is:inline>try { var t = localStorage.getItem('mi-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {} document.documentElement.classList.add('js'); addEventListener('pagereveal', function (e) { var v = e.viewTransition; if (v) { v.ready.catch(function () {}); v.finished.catch(function () {}); } });</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
