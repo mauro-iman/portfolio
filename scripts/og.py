@@ -1,6 +1,6 @@
 """Share images (Open Graph, 1200 x 630) for the home, the CV and every work page, in both languages.
 Run it again after changing a title, a sector, a highlight or a cover:  python scripts/og.py [slug ...]
-Writes public/og/<lang>/<slug>.jpg (home.jpg for the home) and public/og/cv.jpg. Needs: Python with playwright, and the site's node_modules (js-yaml).
+Writes public/og/<lang>/<slug>.jpg (home.jpg for the home) plus public/og/cv.jpg (English CV). Needs: Python with playwright, and the site's node_modules (js-yaml).
 Light version only (DESIGN.md > Open Graph image). Geist loads from Google Fonts, as on the site."""
 import sys, html, json, pathlib, subprocess
 from playwright.sync_api import sync_playwright
@@ -59,7 +59,8 @@ def jobs():
     for l in ('en', 'es'):
         role = site[l]['doc.home'].split('—')[1].strip()
         yield f'{l}/home', page('home', f'<div class="t">{LOGO}<div class="b"><h1>{esc(site[l]["hero.h1"])}</h1><p>{esc(role)} · mauroiman.com</p></div></div>', (985, 300, 730))
-    yield 'cv', page('home', f'<div class="t">{LOGO}<div class="b"><h1>Senior Product Designer</h1><p>CV · Enterprise SaaS, data and AI UX</p></div></div>', (985, 300, 730))
+    for name, sub in (('cv', 'CV · Enterprise SaaS, data and AI UX'), ('es/cv', 'CV · SaaS enterprise, UX de datos e IA')):
+        yield name, page('home', f'<div class="t">{LOGO}<div class="b"><h1>Senior Product Designer</h1><p>{sub}</p></div></div>', (985, 300, 730))
     for slug, d in data['work'].items():
         if d.get('group') == 'list':
             continue
